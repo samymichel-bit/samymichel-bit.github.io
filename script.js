@@ -1,7 +1,8 @@
 /**
  * HackSam Digital Solutions — script.js
  * Fonctionnalités : Navbar scroll, Mobile nav, Scroll reveal,
- * Active nav link, Smooth scroll, Back to top, Contact form (Web3Forms)
+ * Active nav link (aria-current), Project filters, Smooth scroll,
+ * Back to top, Contact form (Web3Forms)
  */
 (function () {
   'use strict';
@@ -18,12 +19,14 @@
   const navToggle = document.getElementById('navToggle');
   const mobileNav = document.getElementById('mobileNav');
 
-  function closeMobile() {
+  function closeMobile(restoreFocus = false) {
     if (!navToggle || !mobileNav) return;
     navToggle.classList.remove('open');
     mobileNav.classList.remove('open');
     document.body.style.overflow = '';
     navToggle.setAttribute('aria-expanded', 'false');
+    mobileNav.setAttribute('aria-hidden', 'true');
+    if (restoreFocus) navToggle.focus();
   }
 
   if (navToggle && mobileNav) {
@@ -32,15 +35,16 @@
       navToggle.classList.toggle('open', isOpen);
       document.body.style.overflow = isOpen ? 'hidden' : '';
       navToggle.setAttribute('aria-expanded', String(isOpen));
+      mobileNav.setAttribute('aria-hidden', String(!isOpen));
     });
 
     mobileNav.querySelectorAll('a').forEach(link => {
-      link.addEventListener('click', closeMobile);
+      link.addEventListener('click', () => closeMobile(false));
     });
 
     document.addEventListener('keydown', e => {
       if (e.key === 'Escape' && mobileNav.classList.contains('open')) {
-        closeMobile();
+        closeMobile(true);
       }
     });
   }
@@ -48,7 +52,9 @@
 
   /* ═══════════════ 3. SCROLL REVEAL ═══════════════ */
   const revealElements = document.querySelectorAll('.reveal');
-  if ('IntersectionObserver' in window) {
+  const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  if (!prefersReducedMotion && 'IntersectionObserver' in window) {
     const revealObserver = new IntersectionObserver(
       (entries) => {
         entries.forEach(entry => {
@@ -65,8 +71,33 @@
     revealElements.forEach(el => el.classList.add('visible'));
   }
 
-  /* ═══════════════ 4. ACTIVE NAV LINK ON SCROLL ═══════════════ */
-  const sections = document.querySelectorAll('section[id]');
+  /* ═══════════════ 4. PROJECT CATEGORY FILTERS ═══════════════ */
+  const filterButtons = document.querySelectorAll('.filter-btn');
+  const projectCards = document.querySelectorAll('.project-card[data-category]');
+
+  if (filterButtons.length && projectCards.length) {
+    filterButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const filter = btn.getAttribute('data-filter');
+
+        filterButtons.forEach(b => {
+          const active = b === btn;
+          b.classList.toggle('active', active);
+          b.setAttribute('aria-pressed', String(active));
+        });
+
+        projectCards.forEach(card => {
+          const category = card.getAttribute('data-category');
+          const show = filter === 'all' || category === filter;
+          card.classList.toggle('is-hidden', !show);
+          if (show) card.classList.add('visible');
+        });
+      });
+    });
+  }
+
+  /* ═══════════════ 5. ACTIVE NAV LINK ON SCROLL ═══════════════ */
+  const sections = document.querySelectorAll('main section[id]');
   const navAnchors = document.querySelectorAll('.nav-links a[href^="#"]');
 
   function updateActiveNav() {
@@ -79,14 +110,20 @@
     navAnchors.forEach(a => {
       const isActive = a.getAttribute('href') === '#' + currentId;
       a.classList.toggle('active', isActive);
+      if (isActive) {
+        a.setAttribute('aria-current', 'true');
+      } else {
+        a.removeAttribute('aria-current');
+      }
     });
   }
 
   if (sections.length && navAnchors.length) {
     window.addEventListener('scroll', debounce(updateActiveNav, 15), { passive: true });
+    updateActiveNav();
   }
 
-  /* ═══════════════ 5. SMOOTH SCROLLING ═══════════════ */
+  /* ═══════════════ 6. SMOOTH SCROLLING ═══════════════ */
   document.querySelectorAll('a[href^="#"]').forEach(anchor => {
     anchor.addEventListener('click', function (e) {
       const targetId = this.getAttribute('href');
@@ -94,51 +131,59 @@
       const target = document.querySelector(targetId);
       if (target) {
         e.preventDefault();
-        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
-        closeMobile();
+        target.scrollIntoView({ behavior: prefersReducedMotion ? 'auto' : 'smooth', block: 'start' });
+        closeMobile(false);
       }
     });
   });
 
-  /* ═══════════════ 6. BACK TO TOP ═══════════════ */
+  /* ═══════════════ 7. BACK TO TOP ═══════════════ */
   let backToTopBtn = document.querySelector('.back-to-top');
   if (!backToTopBtn) {
     backToTopBtn = document.createElement('button');
+    backToTopBtn.type = 'button';
     backToTopBtn.className = 'back-to-top';
     backToTopBtn.innerHTML = '↑';
-    backToTopBtn.setAttribute('aria-label', 'Retour en haut');
+    backToTopBtn.setAttribute('aria-label', 'Retour en haut de la page');
     document.body.appendChild(backToTopBtn);
   }
   backToTopBtn.addEventListener('click', () => {
-    window.scrollTo({ top: 0, behavior: 'smooth' });
+    window.scrollTo({ top: 0, behavior: prefersReducedMotion ? 'auto' : 'smooth' });
   });
   window.addEventListener('scroll', debounce(() => {
     backToTopBtn.classList.toggle('visible', window.scrollY > 500);
   }, 10), { passive: true });
 
-  /* ═══════════════ 7. CONTACT FORM (Web3Forms) ═══════════════ */
+  /* ═══════════════ 8. CONTACT FORM (Web3Forms) ═══════════════ */
+  const contactForm = document.getElementById('contactForm');
   const submitBtn = document.querySelector('.form-submit');
   const formWrap = document.getElementById('contact-form-wrap');
   const formSuccess = document.getElementById('form-success');
 
-  /* ── Inline form validation helpers ── */
   function setFieldError(field, message) {
     if (!field) return;
     const group = field.closest('.form-group');
     if (!group) return;
     field.classList.add('input-error');
-    let errorEl = group.querySelector('.field-error');
+    field.setAttribute('aria-invalid', 'true');
+
+    const errorId = `${field.id}-error`;
+    let errorEl = document.getElementById(errorId);
     if (!errorEl) {
       errorEl = document.createElement('span');
+      errorEl.id = errorId;
       errorEl.className = 'field-error';
       group.appendChild(errorEl);
     }
     errorEl.textContent = message;
+    field.setAttribute('aria-describedby', errorId);
   }
 
   function clearFieldError(field) {
     if (!field) return;
     field.classList.remove('input-error');
+    field.removeAttribute('aria-invalid');
+    field.removeAttribute('aria-describedby');
     const group = field.closest('.form-group');
     if (group) {
       const errorEl = group.querySelector('.field-error');
@@ -157,8 +202,9 @@
     return true;
   }
 
-  async function handleSubmit() {
-    if (!formWrap || !formSuccess || !submitBtn) return;
+  async function handleSubmit(event) {
+    if (event) event.preventDefault();
+    if (!formWrap || !formSuccess || !submitBtn || !contactForm) return;
 
     const fname = document.getElementById('fname');
     const lname = document.getElementById('lname');
@@ -195,9 +241,18 @@
       return '';
     }) && isValid;
 
+    [fname, lname, email, message].forEach(field => {
+      if (field) {
+        field.addEventListener('input', () => clearFieldError(field), { once: true });
+      }
+    });
+
     if (!isValid) {
       const firstError = formWrap.querySelector('.input-error');
-      if (firstError) firstError.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      if (firstError) {
+        firstError.focus();
+        firstError.scrollIntoView({ behavior: prefersReducedMotion ? 'auto' : 'smooth', block: 'center' });
+      }
       return;
     }
 
@@ -207,15 +262,8 @@
     const serviceVal = service ? service.value : '';
     const messageVal = message.value.trim();
 
-    // Real-time validation clear on input
-    [fname, lname, email, message].forEach(field => {
-      if (field) {
-        field.addEventListener('input', () => clearFieldError(field), { once: true });
-      }
-    });
-
     submitBtn.disabled = true;
-    submitBtn.innerHTML = '<span style="display:inline-block;width:16px;height:16px;border:2px solid rgba(255,255,255,0.3);border-top-color:#fff;border-radius:50%;animation:spin 0.6s linear infinite;"></span> Envoi en cours...';
+    submitBtn.innerHTML = '<span style="display:inline-block;width:16px;height:16px;border:2px solid rgba(255,255,255,0.3);border-top-color:#fff;border-radius:50%;animation:spin 0.6s linear infinite;" aria-hidden="true"></span> Envoi en cours...';
 
     const accessKey = 'ef1d518a-732f-43cc-b7b3-8a5c2b207ad2';
     const subject = serviceVal
@@ -239,13 +287,9 @@
       });
 
       if (response.ok) {
-        formWrap.querySelector('.contact-form').style.display = 'none';
+        contactForm.style.display = 'none';
         formSuccess.style.display = 'block';
-        if (fname) fname.value = '';
-        if (lname) lname.value = '';
-        if (email) email.value = '';
-        if (service) service.value = '';
-        if (message) message.value = '';
+        contactForm.reset();
       } else {
         throw new Error('Erreur serveur');
       }
@@ -262,9 +306,8 @@
     }
   }
 
-  window.handleSubmit = handleSubmit;
-  if (submitBtn) {
-    submitBtn.addEventListener('click', handleSubmit);
+  if (contactForm) {
+    contactForm.addEventListener('submit', handleSubmit);
   }
 
   /* ═══════════════ UTILITY: DEBOUNCE ═══════════════ */
