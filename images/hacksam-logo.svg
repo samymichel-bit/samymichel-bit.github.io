@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="hsBg" x1="6" y1="4" x2="58" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FF6B2B"/>
+      <stop offset="100%" stop-color="#E0430B"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#hsBg)"/>
+  <!-- Clean geometric H monogram with modern top-right node -->
+  <rect x="17" y="16" width="8.5" height="32" rx="4" fill="#FFFFFF"/>
+  <rect x="17" y="28" width="30" height="8" rx="4" fill="#FFFFFF"/>
+  <rect x="38.5" y="28" width="8.5" height="20" rx="4" fill="#FFFFFF"/>
+  <circle cx="42.75" cy="20.25" r="4.5" fill="#FFFFFF"/>
+</svg>

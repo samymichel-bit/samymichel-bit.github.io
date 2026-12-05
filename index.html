@@ -3,27 +3,38 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>HackSam Digital Solutions | Samy Michel — Développeur Full-Stack Python, Web &amp; IA</title>
-  <meta name="description" content="Portfolio de Samy Michel (HackSam) — Développeur Full-Stack Python (Django, Flask, FastAPI), PostgreSQL, Docker, React/Tailwind, IA et automatisation n8n / WhatsApp à Yaoundé, Cameroun.">
+  <title>HackSam Digital Solutions | Samy Michel — Ingénierie Full-Stack Python, Web &amp; Automatisation</title>
+  <meta name="description" content="Portfolio de Samy Michel (HackSam) — Développeur Full-Stack Python (Django, Flask, FastAPI), PostgreSQL, Docker, React/Next.js, IA et automatisation n8n / WhatsApp à Yaoundé, Cameroun.">
   <meta name="author" content="Samy Michel — HackSam Digital Solutions">
   <link rel="canonical" href="https://hacksam-github-io.vercel.app/">
 
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://hacksam-github-io.vercel.app/">
-  <meta property="og:title" content="HackSam Digital Solutions | Samy Michel — Développeur Full-Stack Python, Web &amp; IA">
+  <meta property="og:title" content="HackSam Digital Solutions | Samy Michel — Ingénierie Full-Stack Python, Web &amp; Automatisation">
   <meta property="og:description" content="Conception d'applications web full-stack, APIs Python/Django/FastAPI, plateformes SaaS, agents IA et automatisations n8n / WhatsApp.">
-  <meta property="og:image" content="https://hacksam-github-io.vercel.app/images/ma-photo.png">
+  <meta property="og:image" content="https://hacksam-github-io.vercel.app/images/hacksam-logo.svg">
 
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="HackSam Digital Solutions | Samy Michel — Développeur Full-Stack">
   <meta name="twitter:description" content="Applications web full-stack, APIs Python/Django/FastAPI, Docker, Redis/Celery, IA et automatisation.">
-  <meta name="twitter:image" content="https://hacksam-github-io.vercel.app/images/ma-photo.png">
+  <meta name="twitter:image" content="https://hacksam-github-io.vercel.app/images/hacksam-logo.svg">
 
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23FF7A00'/%3E%3Ctext x='32' y='42' font-family='Inter,Arial,sans-serif' font-size='30' font-weight='800' fill='white' text-anchor='middle'%3EH%3C/text%3E%3C/svg%3E">
+  <link rel="icon" type="image/svg+xml" href="images/hacksam-logo.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('hacksam-theme');
+        if (saved === 'light') {
+          document.documentElement.setAttribute('data-theme', 'light');
+        }
+      } catch (e) {}
+    })();
+  </script>
 
   <script type="application/ld+json">
   {
@@ -32,7 +43,7 @@
     "name": "Samy Michel",
     "alternateName": "HackSam",
     "url": "https://hacksam-github-io.vercel.app/",
-    "image": "https://hacksam-github-io.vercel.app/images/ma-photo.png",
+    "image": "https://hacksam-github-io.vercel.app/images/hacksam-logo.svg",
     "jobTitle": "Développeur Full-Stack Python, Web & Automatisation",
     "address": {
       "@type": "PostalAddress",
@@ -44,7 +55,7 @@
     ],
     "knowsAbout": [
       "Python", "Django", "Flask", "FastAPI", "PostgreSQL",
-      "HTML5", "CSS3", "JavaScript", "Tailwind CSS",
+      "HTML5", "CSS3", "JavaScript", "Tailwind CSS", "React", "Next.js",
       "Docker", "Redis", "Celery", "n8n", "WhatsApp Business API"
     ]
   }
@@ -54,524 +65,494 @@
 
   <a href="#main-content" class="skip-link visually-hidden">Aller au contenu principal</a>
 
-  <!-- ═══════════════ HEADER / NAVBAR ═══════════════ -->
+  <!-- ═══════════════ TOP BAR (STRICT 3-ZONE CONTRACT) ═══════════════ -->
   <header class="navbar" id="navbar">
     <div class="container nav-inner">
-      <a href="#hero" class="nav-logo">
-        <img src="images/ma-photo.png" alt="Samy Michel — HackSam" class="nav-logo-img" width="38" height="38">
-        <span class="nav-logo-text">Hack<span>Sam</span></span>
+      <!-- Zone 1: Brand Wordmark + Clean Geometric H Logo -->
+      <a href="#hero" class="nav-brand" aria-label="HackSam — Accueil">
+        <img src="images/hacksam-logo.svg" alt="" class="brand-mark" width="28" height="28">
+        <span>Hack<span class="brand-wordmark-accent">Sam</span></span>
       </a>
+
+      <!-- Zone 2: Clean Single-Line Text Navigation -->
       <nav aria-label="Navigation principale">
         <ul class="nav-links">
-          <li><a href="#about">À propos</a></li>
-          <li><a href="#competences">Compétences</a></li>
           <li><a href="#projects">Projets</a></li>
-          <li><a href="#ai-solutions">IA &amp; Auto</a></li>
-          <li><a href="#process">Processus</a></li>
-          <li><a href="#contact" class="btn btn-primary btn-sm">Démarrer un projet</a></li>
+          <li><a href="#expertise">Expertise</a></li>
+          <li><a href="#automation">Automatisation</a></li>
+          <li><a href="#about">À propos</a></li>
+          <li><a href="#contact">Contact</a></li>
         </ul>
       </nav>
-      <button class="nav-toggle" id="navToggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="mobileNav">
+
+      <!-- Zone 3: Single Primary CTA -->
+      <div class="nav-cta">
+        <a href="#contact" class="btn btn-primary btn-sm">Démarrer un projet</a>
+      </div>
+
+      <button class="nav-toggle" id="navToggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="mobileDrawer">
         <span></span><span></span><span></span>
       </button>
     </div>
   </header>
 
-  <!-- Mobile Nav Overlay -->
-  <nav class="mobile-nav" id="mobileNav" aria-label="Navigation mobile" aria-hidden="true">
-    <a href="#about">À propos</a>
-    <a href="#competences">Compétences</a>
-    <a href="#projects">Projets</a>
-    <a href="#ai-solutions">IA &amp; Automatisation</a>
-    <a href="#process">Processus</a>
-    <a href="#contact">Contact</a>
-    <a href="#contact" class="btn btn-primary" style="margin-top:0.5rem;">Démarrer un projet</a>
+  <!-- Mobile Navigation Drawer -->
+  <nav class="mobile-drawer" id="mobileDrawer" aria-label="Navigation mobile" aria-hidden="true">
+    <div class="mobile-drawer-links">
+      <a href="#projects">Projets</a>
+      <a href="#expertise">Expertise</a>
+      <a href="#automation">Automatisation &amp; IA</a>
+      <a href="#about">À propos &amp; Méthode</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <div class="mobile-drawer-footer">
+      <a href="#contact" class="btn btn-primary">Démarrer un projet</a>
+      <div class="mobile-drawer-row">
+        <a href="https://github.com/samymichel-bit" class="btn btn-secondary btn-sm" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        <button type="button" class="theme-toggle" data-theme-toggle aria-label="Changer le thème clair ou sombre">
+          <span data-theme-label>Mode clair</span>
+        </button>
+      </div>
+    </div>
   </nav>
 
   <main id="main-content">
 
-    <!-- ═══════════════ 1. HERO ═══════════════ -->
-    <section id="hero" tabindex="-1">
-      <div class="hero-bg" aria-hidden="true">
-        <div class="orb orb-1"></div>
-        <div class="orb orb-2"></div>
-      </div>
-      <div class="container hero-grid">
-        <div class="hero-content">
-          <div class="hero-badge reveal">
-            <span class="dot" aria-hidden="true"></span>
-            Disponible pour projets &amp; collaborations — Yaoundé, Cameroun
-          </div>
-          <h1 class="hero-title reveal reveal-delay-1">
-            Samy Michel — Développeur <span class="accent">Full-Stack</span>, Backend Python &amp; Automatisation.
-          </h1>
-          <p class="hero-sub reveal reveal-delay-2">
-            Sous la bannière <strong>HackSam Digital Solutions</strong>, je conçois des applications web robustes, des APIs Python (Django, Flask, FastAPI), des architectures PostgreSQL / Docker et des automatisations n8n &amp; WhatsApp.
-          </p>
-          <div class="hero-cta reveal reveal-delay-3">
-            <a href="#projects" class="btn btn-primary">Voir mes projets</a>
-            <a href="#contact" class="btn btn-outline">Démarrer un projet</a>
-            <a href="https://github.com/samymichel-bit" class="btn btn-ghost" target="_blank" rel="noopener noreferrer" aria-label="Profil GitHub de Samy Michel">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11.03 11.03 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.08 0 4.41-2.69 5.39-5.26 5.67.41.36.78 1.06.78 2.14 0 1.55-.01 2.8-.01 3.18 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
-              GitHub
-            </a>
-          </div>
-          <div class="hero-stats reveal reveal-delay-3">
-            <div class="stat">
-              <div class="stat-num">10<span>+</span></div>
-              <div class="stat-label">Projets web &amp; applicatifs</div>
+    <!-- ═══════════════ 1. HERO (EDITORIAL SPLIT + PROOF STRIP) ═══════════════ -->
+    <section class="hero" id="hero" tabindex="-1">
+      <div class="container">
+        <div class="hero-split">
+          <div class="hero-copy">
+            <div>
+              <div class="hero-meta-line">
+                <strong>Samy Michel</strong>
+                <span aria-hidden="true">·</span>
+                <span>Yaoundé, Cameroun</span>
+                <span aria-hidden="true">·</span>
+                <span>Disponible pour missions &amp; produits</span>
+              </div>
+              <h1 class="hero-title">
+                Des systèmes web pensés pour durer, de l'API jusqu'à <span class="accent">l'écran</span>.
+              </h1>
+              <p class="hero-lead">
+                Fondateur de <strong>HackSam Digital Solutions</strong>, je conçois des plateformes full-stack, des APIs Python (Django, Flask, FastAPI), des bases PostgreSQL conteneurisées sous Docker et des automatisations n8n &amp; WhatsApp taillées pour le terrain.
+              </p>
             </div>
-            <div class="stat">
-              <div class="stat-num">12<span>+</span></div>
-              <div class="stat-label">Technologies &amp; outils</div>
-            </div>
-            <div class="stat">
-              <div class="stat-num">End<span>-to-End</span></div>
-              <div class="stat-label">De l'API au déploiement</div>
+            <div class="hero-actions">
+              <a href="#projects" class="btn btn-primary">Explorer mes projets</a>
+              <a href="#contact" class="btn btn-secondary">Démarrer un projet</a>
+              <a href="https://github.com/samymichel-bit" class="btn btn-text" target="_blank" rel="noopener noreferrer">
+                GitHub
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17L17 7M17 7H8M17 7V16"/></svg>
+              </a>
             </div>
           </div>
+
+          <figure class="hero-media">
+            <img
+              src="/src/assets/images/hero_dev_workspace_1796500002976.jpg"
+              alt="Poste de développement Full-Stack affichant du code Python et des courbes d'API web sur écran large"
+              referrerpolicy="no-referrer"
+              width="1200"
+              height="900"
+            >
+            <figcaption class="hero-media-scrim">
+              <div class="hero-caption-top">HackSam Digital Solutions</div>
+              <div class="hero-caption-meta">Python · Django &amp; FastAPI · PostgreSQL · Docker · n8n</div>
+            </figcaption>
+          </figure>
         </div>
-        <div class="hero-visual reveal reveal-delay-2" aria-hidden="true">
-          <div class="visual-mockup">
-            <div class="mockup-browser">
-              <div class="mockup-bar">
-                <span class="dot-red"></span>
-                <span class="dot-yellow"></span>
-                <span class="dot-green"></span>
-                <div class="mockup-url">api.hacksam.dev/v1/health</div>
-              </div>
-              <div class="mockup-code">
-                <div class="code-line"><span class="c-kw">from</span> fastapi <span class="c-kw">import</span> FastAPI</div>
-                <div class="code-line"><span class="c-kw">from</span> celery <span class="c-kw">import</span> Celery</div>
-                <div class="code-line">&nbsp;</div>
-                <div class="code-line">app = FastAPI(title=<span class="c-str">"HackSam API"</span>)</div>
-                <div class="code-line"><span class="c-dec">@app.get</span>(<span class="c-str">"/status"</span>)</div>
-                <div class="code-line"><span class="c-kw">def</span> <span class="c-fn">health</span>():</div>
-                <div class="code-line">&nbsp;&nbsp;<span class="c-kw">return</span> {<span class="c-str">"db"</span>: <span class="c-str">"postgres"</span>, <span class="c-str">"cache"</span>: <span class="c-str">"redis"</span>}</div>
-              </div>
-            </div>
-            <div class="mockup-phone">
-              <div class="phone-notch"></div>
-              <div class="phone-content">
-                <div class="phone-pill">BOZA &amp; EduDoc</div>
-                <div class="mock-line w-80"></div>
-                <div class="mock-block-sm"></div>
-                <div class="phone-badge">✓ Mobile Money &amp; WhatsApp</div>
-              </div>
-            </div>
+
+        <!-- Full-Width 4-Column Editorial Proof Strip -->
+        <div class="proof-strip" aria-label="Chiffres clés">
+          <div class="proof-cell">
+            <div class="proof-value">10<span>+</span></div>
+            <div class="proof-label">Applications web, plateformes SaaS et prototypes interactifs livrés</div>
+          </div>
+          <div class="proof-cell">
+            <div class="proof-value">12<span>+</span></div>
+            <div class="proof-label">Technologies backend, frontend et infrastructure déployées en production</div>
+          </div>
+          <div class="proof-cell">
+            <div class="proof-value">End<span>-to-End</span></div>
+            <div class="proof-label">Du schéma relationnel PostgreSQL jusqu'au conteneur Docker en ligne</div>
+          </div>
+          <div class="proof-cell">
+            <div class="proof-value">24<span>h</span></div>
+            <div class="proof-label">Délai moyen pour un premier retour technique et un cadrage clair</div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ═══════════════ 2. À PROPOS ═══════════════ -->
-    <section id="about" tabindex="-1">
-      <div class="container">
-        <div class="about-grid">
-          <div class="about-visual reveal">
-            <div class="about-image-wrapper">
-              <img src="images/ma-photo.png" alt="Portrait de Samy Michel, fondateur de HackSam" class="about-main-photo" loading="lazy" width="460" height="460">
-              <div class="about-float-badge">
-                <span class="dot" aria-hidden="true"></span>
-                Ingénierie Web, Backend &amp; IA
-              </div>
-            </div>
-          </div>
-          <div class="about-content reveal reveal-delay-1">
-            <span class="section-label">À propos</span>
-            <h2 class="section-title">De la logique serveur à l'expérience utilisateur</h2>
-            <p class="section-sub">
-              Je suis <strong>Samy Michel</strong>, développeur logiciel basé à Yaoundé (Cameroun) et fondateur de <strong>HackSam Digital Solutions</strong>. Je construis des applications web complètes : modélisation PostgreSQL, APIs REST en Python, tâches asynchrones avec Redis et Celery, interfaces responsives et automatisations métiers.
-            </p>
-            <p class="section-sub" style="margin-top:1rem;">
-              Mes réalisations couvrent des plateformes d'emploi flexible (<strong>BOZA</strong>), des outils éducatifs avec rendu scientifique et paiement mobile (<strong>EduDoc</strong>), des applications d'analyse par abonnement (<strong>PRO1X</strong>) et des interfaces IA locales (<strong>HackSamAI</strong>).
-            </p>
-            <div class="about-values">
-              <div class="value-item">
-                <div class="value-icon" aria-hidden="true">🧱</div>
-                <div>
-                  <div class="value-label">Architecture Propre</div>
-                  <div class="value-desc">APIs structurées, séparation des responsabilités et code maintenable.</div>
-                </div>
-              </div>
-              <div class="value-item">
-                <div class="value-icon" aria-hidden="true">🐳</div>
-                <div>
-                  <div class="value-label">Prêt pour la Production</div>
-                  <div class="value-desc">Conteneurisation Docker, PostgreSQL, Redis et workflows Git rigoureux.</div>
-                </div>
-              </div>
-              <div class="value-item">
-                <div class="value-icon" aria-hidden="true">📱</div>
-                <div>
-                  <div class="value-label">Adapté au Terrain</div>
-                  <div class="value-desc">Interfaces mobile-first légères et intégrations WhatsApp / Mobile Money.</div>
-                </div>
-              </div>
-              <div class="value-item">
-                <div class="value-icon" aria-hidden="true">🤖</div>
-                <div>
-                  <div class="value-label">Automatisation &amp; IA</div>
-                  <div class="value-desc">Workflows n8n, bots conversationnels et connecteurs API sur mesure.</div>
-                </div>
-              </div>
-            </div>
-          </div>
+    <!-- ═══════════════ SUBTLE EDITORIAL MARQUEE DIVIDER ═══════════════ -->
+    <div class="marquee-band" aria-hidden="true">
+      <div class="marquee-track">
+        <div class="marquee-group">
+          <span>Python &amp; Django</span><span class="marquee-sep">·</span>
+          <span>FastAPI &amp; Flask</span><span class="marquee-sep">·</span>
+          <span>PostgreSQL</span><span class="marquee-sep">·</span>
+          <span>Redis &amp; Celery</span><span class="marquee-sep">·</span>
+          <span>React &amp; Next.js</span><span class="marquee-sep">·</span>
+          <span>Tailwind CSS</span><span class="marquee-sep">·</span>
+          <span>Docker &amp; Nginx</span><span class="marquee-sep">·</span>
+          <span>Workflows n8n</span><span class="marquee-sep">·</span>
+          <span>WhatsApp Business API</span><span class="marquee-sep">·</span>
+          <span>Mobile Money</span><span class="marquee-sep">·</span>
+        </div>
+        <div class="marquee-group">
+          <span>Python &amp; Django</span><span class="marquee-sep">·</span>
+          <span>FastAPI &amp; Flask</span><span class="marquee-sep">·</span>
+          <span>PostgreSQL</span><span class="marquee-sep">·</span>
+          <span>Redis &amp; Celery</span><span class="marquee-sep">·</span>
+          <span>React &amp; Next.js</span><span class="marquee-sep">·</span>
+          <span>Tailwind CSS</span><span class="marquee-sep">·</span>
+          <span>Docker &amp; Nginx</span><span class="marquee-sep">·</span>
+          <span>Workflows n8n</span><span class="marquee-sep">·</span>
+          <span>WhatsApp Business API</span><span class="marquee-sep">·</span>
+          <span>Mobile Money</span><span class="marquee-sep">·</span>
         </div>
       </div>
-    </section>
+    </div>
 
-    <!-- ═══════════════ 3. COMPÉTENCES & SERVICES ═══════════════ -->
-    <section id="competences" class="bg-alt" tabindex="-1">
+    <!-- ═══════════════ 2. RÉALISATIONS / PROJETS (BENTO SHOWCASE) ═══════════════ -->
+    <section class="section" id="projects" tabindex="-1">
       <div class="container">
-        <div class="section-header reveal">
-          <span class="section-label">Compétences &amp; Services</span>
-          <h2 class="section-title">Stack technique et solutions sur mesure</h2>
-          <p class="section-sub">Une maîtrise cohérente du backend Python jusqu'au frontend moderne, complétée par l'automatisation et le déploiement conteneurisé.</p>
-        </div>
-
-        <!-- Stack Technique Structurée -->
-        <div class="tech-matrix reveal">
-          <div class="tech-group">
-            <div class="tech-group-header">
-              <span class="tech-group-dot"></span>
-              <h3>Backend &amp; Bases de données</h3>
-            </div>
-            <div class="tech-pills">
-              <span class="tech-pill">Python</span>
-              <span class="tech-pill">Django &amp; DRF</span>
-              <span class="tech-pill">Flask</span>
-              <span class="tech-pill">FastAPI</span>
-              <span class="tech-pill">PostgreSQL</span>
-              <span class="tech-pill">APIs REST</span>
-            </div>
+        <div class="section-head">
+          <div class="section-head-copy">
+            <span class="kicker"><span class="kicker-accent">01.</span> Travaux sélectionnés</span>
+            <h2 class="section-title">Projets concrets et plateformes déployées</h2>
+            <p class="section-lead">Cliquez sur n'importe quel projet pour ouvrir son étude de cas détaillée : architecture, choix techniques et accès direct à la démo ou au dépôt.</p>
           </div>
 
-          <div class="tech-group">
-            <div class="tech-group-header">
-              <span class="tech-group-dot"></span>
-              <h3>Frontend &amp; Interfaces Web</h3>
-            </div>
-            <div class="tech-pills">
-              <span class="tech-pill">HTML5 &amp; CSS3</span>
-              <span class="tech-pill">JavaScript</span>
-              <span class="tech-pill">Tailwind CSS</span>
-              <span class="tech-pill">React / Next.js</span>
-              <span class="tech-pill">Responsive Design</span>
-            </div>
-          </div>
-
-          <div class="tech-group">
-            <div class="tech-group-header">
-              <span class="tech-group-dot"></span>
-              <h3>Infra, Async &amp; Versioning</h3>
-            </div>
-            <div class="tech-pills">
-              <span class="tech-pill">Docker</span>
-              <span class="tech-pill">Redis</span>
-              <span class="tech-pill">Celery</span>
-              <span class="tech-pill">Git &amp; GitHub</span>
-              <span class="tech-pill">Nginx</span>
-            </div>
-          </div>
-
-          <div class="tech-group">
-            <div class="tech-group-header">
-              <span class="tech-group-dot"></span>
-              <h3>Automatisation &amp; Intégrations</h3>
-            </div>
-            <div class="tech-pills">
-              <span class="tech-pill">n8n</span>
-              <span class="tech-pill">APIs WhatsApp</span>
-              <span class="tech-pill">Webhooks</span>
-              <span class="tech-pill">Agents IA (LLM)</span>
-            </div>
+          <div class="filter-bar" role="group" aria-label="Filtrer les projets par catégorie">
+            <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true">Tous (8)</button>
+            <button type="button" class="filter-btn" data-filter="platform" aria-pressed="false">Plateformes &amp; SaaS</button>
+            <button type="button" class="filter-btn" data-filter="ai" aria-pressed="false">IA &amp; Éducation</button>
+            <button type="button" class="filter-btn" data-filter="web" aria-pressed="false">Sites &amp; E-commerce</button>
           </div>
         </div>
 
-        <!-- Services Bento -->
-        <div class="skills-bento">
-          <div class="skill-card skill-featured reveal">
-            <div class="skill-icon-box" aria-hidden="true">⚙️</div>
-            <div class="skill-content">
-              <h3>Développement d'Applications Web Full-Stack</h3>
-              <p>Conception complète de plateformes web et SaaS : architecture backend en Django, Flask ou FastAPI, base PostgreSQL, tâches asynchrones Redis/Celery et interfaces modernes responsives.</p>
-              <div class="skill-tags">
-                <span>Python / Django</span>
-                <span>FastAPI / Flask</span>
-                <span>PostgreSQL</span>
-                <span>Tailwind CSS</span>
-                <span>Docker</span>
-              </div>
-            </div>
-          </div>
-
-          <div class="skill-card reveal reveal-delay-1">
-            <div class="skill-icon-box" aria-hidden="true">🤖</div>
-            <div class="skill-content">
-              <h3>Automatisation &amp; Intégrations WhatsApp</h3>
-              <p>Orchestration de workflows avec n8n, bots WhatsApp Business, connexion d'APIs tierces et assistants IA pour automatiser les échanges et tâches répétitives.</p>
-              <div class="skill-tags">
-                <span>n8n</span>
-                <span>WhatsApp API</span>
-                <span>Webhooks</span>
-                <span>Agents IA</span>
-              </div>
-            </div>
-          </div>
-
-          <div class="skill-card reveal reveal-delay-1">
-            <div class="skill-icon-box" aria-hidden="true">💻</div>
-            <div class="skill-content">
-              <h3>Sites Vitrines &amp; E-commerce Léger</h3>
-              <p>Sites rapides, optimisés SEO et mobile-first avec tunnel de prise de contact ou commande directe via WhatsApp.</p>
-              <div class="skill-tags">
-                <span>HTML / CSS / JS</span>
-                <span>SEO</span>
-                <span>Mobile-first</span>
-                <span>Conversion</span>
-              </div>
-            </div>
-          </div>
-
-          <div class="skill-card reveal reveal-delay-2">
-            <div class="skill-icon-box" aria-hidden="true">🔌</div>
-            <div class="skill-content">
-              <h3>APIs, Backends &amp; Traitement Async</h3>
-              <p>Création d'APIs sécurisées (JWT, validation, pagination), files de tâches Celery + Redis et intégration de passerelles de paiement.</p>
-              <div class="skill-tags">
-                <span>REST API</span>
-                <span>Redis &amp; Celery</span>
-                <span>JWT Auth</span>
-              </div>
-            </div>
-          </div>
-
-          <div class="skill-card reveal reveal-delay-2">
-            <div class="skill-icon-box" aria-hidden="true">🚀</div>
-            <div class="skill-content">
-              <h3>Conteneurisation &amp; Mise en Ligne</h3>
-              <p>Préparation d'environnements reproductibles avec Docker, gestion Git/GitHub, déploiement et maintenance applicative.</p>
-              <div class="skill-tags">
-                <span>Docker Compose</span>
-                <span>Git / GitHub</span>
-                <span>Maintenance</span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ═══════════════ 4. RÉALISATIONS ═══════════════ -->
-    <section id="projects" tabindex="-1">
-      <div class="container">
-        <div class="section-header reveal">
-          <span class="section-label">Réalisations</span>
-          <h2 class="section-title">Projets concrets et solutions déployées</h2>
-          <p class="section-sub">Une sélection de plateformes full-stack, d'outils IA et de sites vitrines développés et documentés.</p>
-        </div>
-
-        <!-- Filtres Projets -->
-        <div class="project-filters reveal" role="group" aria-label="Filtrer les projets par catégorie">
-          <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true">Tous (8)</button>
-          <button type="button" class="filter-btn" data-filter="platform" aria-pressed="false">Plateformes &amp; SaaS</button>
-          <button type="button" class="filter-btn" data-filter="ai" aria-pressed="false">IA &amp; Éducation</button>
-          <button type="button" class="filter-btn" data-filter="web" aria-pressed="false">Sites &amp; E-commerce</button>
-        </div>
-
-        <div class="projects-grid">
-          <!-- Projet 1 : BOZA -->
-          <article class="project-card reveal" data-category="platform">
-            <div class="project-thumbnail p-boza">
-              <span class="project-badge-top">Projet Phare</span>
-              <div class="project-thumb-icon" aria-hidden="true">💼</div>
-              <div class="project-overlay">
-                <a href="https://boza-project.vercel.app" class="btn btn-primary btn-sm" target="_blank" rel="noopener noreferrer">Voir en ligne</a>
-              </div>
-            </div>
+        <div class="projects-bento" id="projectsGrid">
+          <!-- 1. BOZA (Featured Wide Card) -->
+          <article class="project-card featured" data-category="platform" data-project-id="boza">
+            <button type="button" class="project-media-btn" data-open-project="boza" aria-label="Ouvrir l'étude de cas de BOZA — Emploi Flexible">
+              <img
+                src="/src/assets/images/project_boza_app_1796500004036.jpg"
+                alt="Professionnel consultant des offres de missions sur une application mobile d'emploi et un ordinateur portable"
+                loading="lazy"
+                referrerpolicy="no-referrer"
+              >
+              <span class="project-media-scrim" aria-hidden="true"></span>
+              <span class="project-inspect-hint" aria-hidden="true">Étude de cas ↗</span>
+            </button>
             <div class="project-body">
-              <span class="project-category">Plateforme Emploi &amp; Missions</span>
+              <div class="project-meta">
+                <span class="project-meta-highlight">Projet Phare</span>
+                <span aria-hidden="true">·</span>
+                <span>Plateforme Emploi &amp; Missions</span>
+                <span aria-hidden="true">·</span>
+                <span>Cameroun</span>
+              </div>
               <h3 class="project-title">BOZA — Emploi Flexible</h3>
-              <p class="project-desc">Plateforme de mise en relation entre entreprises et chercheurs de missions courtes au Cameroun : publication d'offres, candidatures, matching, notifications asynchrones et validation de mission.</p>
-              <div class="project-tech">
-                <span>Python / Django</span>
-                <span>PostgreSQL</span>
-                <span>Redis &amp; Celery</span>
-                <span>React / Tailwind</span>
-                <span>Docker</span>
-              </div>
-              <div class="project-links">
-                <a href="https://boza-project.vercel.app" class="project-link" target="_blank" rel="noopener noreferrer">Démo en ligne ↗</a>
+              <p class="project-desc">Plateforme complète de mise en relation entre entreprises et chercheurs de missions courtes au Cameroun : publication d'offres, candidatures, matching, files asynchrones Celery/Redis et validation de mission.</p>
+              <div class="project-stack">Python / Django · PostgreSQL · Redis &amp; Celery · React / Tailwind · Docker</div>
+              <div class="project-actions">
+                <button type="button" class="inline-link inline-link-accent" data-open-project="boza">Étude de cas →</button>
+                <a href="https://boza-project.vercel.app" class="inline-link" target="_blank" rel="noopener noreferrer">Démo en ligne ↗</a>
               </div>
             </div>
           </article>
 
-          <!-- Projet 2 : EduDoc / EduBot -->
-          <article class="project-card reveal reveal-delay-1" data-category="ai">
-            <div class="project-thumbnail p-edudoc">
-              <span class="project-badge-top">EdTech &amp; IA</span>
-              <div class="project-thumb-icon" aria-hidden="true">🎓</div>
-            </div>
+          <!-- 2. EduDoc (EduBot) -->
+          <article class="project-card" data-category="ai" data-project-id="edudoc">
+            <button type="button" class="project-media-btn" data-open-project="edudoc" aria-label="Ouvrir l'étude de cas de EduDoc (EduBot)">
+              <img
+                src="/src/assets/images/project_edudoc_study_1796500005871.jpg"
+                alt="Étudiante résolvant des exercices scientifiques à l'aide d'une tablette affichant des courbes mathématiques et d'un cahier"
+                loading="lazy"
+                referrerpolicy="no-referrer"
+              >
+              <span class="project-media-scrim" aria-hidden="true"></span>
+              <span class="project-inspect-hint" aria-hidden="true">Étude de cas ↗</span>
+            </button>
             <div class="project-body">
-              <span class="project-category">Application Académique &amp; IA</span>
+              <div class="project-meta">
+                <span class="project-meta-highlight">EdTech &amp; IA</span>
+                <span aria-hidden="true">·</span>
+                <span>Application Académique</span>
+              </div>
               <h3 class="project-title">EduDoc (EduBot)</h3>
-              <p class="project-desc">Plateforme d'assistance académique pour élèves et étudiants en Afrique francophone : résolution d'épreuves, rendu scientifique KaTeX, génération PDF, mode hors-ligne et intégration Mobile Money.</p>
-              <div class="project-tech">
-                <span>TypeScript / React</span>
-                <span>Tailwind CSS</span>
-                <span>Express</span>
-                <span>KaTeX &amp; jsPDF</span>
-                <span>Gemini AI</span>
-              </div>
-              <div class="project-links">
-                <span class="project-link-muted">Dépôt privé — architecture documentée</span>
+              <p class="project-desc">Plateforme d'assistance académique pour l'Afrique francophone : résolution d'épreuves, rendu scientifique KaTeX, export PDF, mode hors-ligne et paiement Mobile Money.</p>
+              <div class="project-stack">TypeScript · React · Express · KaTeX &amp; jsPDF · Gemini AI</div>
+              <div class="project-actions">
+                <button type="button" class="inline-link inline-link-accent" data-open-project="edudoc">Étude de cas →</button>
+                <span class="inline-link-muted">Dépôt privé</span>
               </div>
             </div>
           </article>
 
-          <!-- Projet 3 : PRO1X -->
-          <article class="project-card reveal reveal-delay-2" data-category="platform">
-            <div class="project-thumbnail p-pro1x">
-              <span class="project-badge-top">Full-Stack</span>
-              <div class="project-thumb-icon" aria-hidden="true">📊</div>
-              <div class="project-overlay">
-                <a href="https://pro1x-frontend-olive.vercel.app" class="btn btn-primary btn-sm" target="_blank" rel="noopener noreferrer">Voir en ligne</a>
-              </div>
-            </div>
+          <!-- 3. PRO1X -->
+          <article class="project-card wide" data-category="platform" data-project-id="pro1x">
+            <button type="button" class="project-media-btn" data-open-project="pro1x" aria-label="Ouvrir l'étude de cas de PRO1X — Analyse Sportive">
+              <img
+                src="/src/assets/images/project_pro1x_football_1796500005631.jpg"
+                alt="Smartphone affichant un tableau d'analyse de match de football avec heatmap et probabilités de victoire"
+                loading="lazy"
+                referrerpolicy="no-referrer"
+              >
+              <span class="project-media-scrim" aria-hidden="true"></span>
+              <span class="project-inspect-hint" aria-hidden="true">Étude de cas ↗</span>
+            </button>
             <div class="project-body">
-              <span class="project-category">SaaS par Abonnement</span>
+              <div class="project-meta">
+                <span class="project-meta-highlight">Full-Stack</span>
+                <span aria-hidden="true">·</span>
+                <span>SaaS par Abonnement</span>
+              </div>
               <h3 class="project-title">PRO1X — Analyse Sportive</h3>
-              <p class="project-desc">Application web mobile-first de pronostics sportifs par abonnement, adossée à une API Django REST Framework avec authentification JWT et conteneurisation Docker.</p>
-              <div class="project-tech">
-                <span>Next.js / TypeScript</span>
-                <span>Tailwind CSS</span>
-                <span>Django REST</span>
-                <span>JWT</span>
-                <span>Docker</span>
-              </div>
-              <div class="project-links">
-                <a href="https://pro1x-frontend-olive.vercel.app" class="project-link" target="_blank" rel="noopener noreferrer">Démo en ligne ↗</a>
-                <a href="https://github.com/samymichel-bit/pro1x-frontend" class="project-link" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+              <p class="project-desc">Application web mobile-first de pronostics sportifs par abonnement, adossée à une API Django REST Framework sécurisée par JWT et conteneurisée sous Docker.</p>
+              <div class="project-stack">Next.js · TypeScript · Tailwind CSS · Django REST · JWT · Docker</div>
+              <div class="project-actions">
+                <button type="button" class="inline-link inline-link-accent" data-open-project="pro1x">Étude de cas →</button>
+                <a href="https://pro1x-frontend-olive.vercel.app" class="inline-link" target="_blank" rel="noopener noreferrer">Démo en ligne ↗</a>
+                <a href="https://github.com/samymichel-bit/pro1x-frontend" class="inline-link" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
               </div>
             </div>
           </article>
 
-          <!-- Projet 4 : HackSamAI -->
-          <article class="project-card reveal" data-category="ai">
-            <div class="project-thumbnail p-hacksamai">
-              <span class="project-badge-top">Open Source</span>
-              <div class="project-thumb-icon" aria-hidden="true">🧠</div>
-              <div class="project-overlay">
-                <a href="https://github.com/samymichel-bit/hacksamAI" class="btn btn-primary btn-sm" target="_blank" rel="noopener noreferrer">Voir sur GitHub</a>
-              </div>
-            </div>
+          <!-- 4. HackSamAI -->
+          <article class="project-card wide" data-category="ai" data-project-id="hacksamai">
+            <button type="button" class="project-media-btn" data-open-project="hacksamai" aria-label="Ouvrir l'étude de cas de HackSamAI">
+              <img
+                src="/src/assets/images/project_hacksamai_chat_1796500006404.jpg"
+                alt="Ordinateur portable affichant une interface sombre de chat IA avec onde vocale orange"
+                loading="lazy"
+                referrerpolicy="no-referrer"
+              >
+              <span class="project-media-scrim" aria-hidden="true"></span>
+              <span class="project-inspect-hint" aria-hidden="true">Étude de cas ↗</span>
+            </button>
             <div class="project-body">
-              <span class="project-category">IA Conversationnelle Client-Side</span>
+              <div class="project-meta">
+                <span class="project-meta-highlight">Open Source</span>
+                <span aria-hidden="true">·</span>
+                <span>IA Conversationnelle Client-Side</span>
+              </div>
               <h3 class="project-title">HackSamAI</h3>
-              <p class="project-desc">Interface IA conversationnelle 100 % côté client sans backend : streaming, agents personnalisables, mémoire persistante IndexedDB, chiffrement local AES-GCM et dictée vocale.</p>
-              <div class="project-tech">
-                <span>HTML5 / JS</span>
-                <span>IndexedDB</span>
-                <span>Web Crypto AES-GCM</span>
-                <span>Mistral API</span>
-              </div>
-              <div class="project-links">
-                <a href="https://github.com/samymichel-bit/hacksamAI" class="project-link" target="_blank" rel="noopener noreferrer">Code source GitHub ↗</a>
+              <p class="project-desc">Interface IA conversationnelle 100 % côté client sans serveur : streaming temps réel, agents personnalisables, mémoire locale IndexedDB, chiffrement AES-GCM et dictée vocale.</p>
+              <div class="project-stack">HTML5 / JS · IndexedDB · Web Crypto AES-GCM · Mistral API</div>
+              <div class="project-actions">
+                <button type="button" class="inline-link inline-link-accent" data-open-project="hacksamai">Étude de cas →</button>
+                <a href="https://github.com/samymichel-bit/hacksamAI" class="inline-link" target="_blank" rel="noopener noreferrer">Code source GitHub ↗</a>
               </div>
             </div>
           </article>
 
-          <!-- Projet 5 : Afrik Feu -->
-          <article class="project-card reveal reveal-delay-1" data-category="web">
-            <div class="project-thumbnail p-afrikfeu">
-              <div class="project-thumb-icon" aria-hidden="true">🧯</div>
-              <div class="project-overlay">
-                <a href="https://afrikfeu-github-io.vercel.app" class="btn btn-primary btn-sm" target="_blank" rel="noopener noreferrer">Voir en ligne</a>
+          <!-- 5. Afrik Feu et Services (Literal UI Preview: Fire Safety Equipment Catalog) -->
+          <article class="project-card" data-category="web" data-project-id="afrikfeu">
+            <button type="button" class="project-media-btn" data-open-project="afrikfeu" aria-label="Ouvrir l'étude de cas de Afrik Feu et Services">
+              <div class="project-svg-stage" aria-hidden="true">
+                <svg viewBox="0 0 360 225" fill="none">
+                  <!-- Mini site frame -->
+                  <rect x="14" y="14" width="332" height="197" rx="10" fill="#0F121A" stroke="rgba(255,255,255,0.12)"/>
+                  <line x1="14" y1="44" x2="346" y2="44" stroke="rgba(255,255,255,0.08)"/>
+                  <text x="30" y="33" fill="#F4F4F6" font-family="Plus Jakarta Sans, sans-serif" font-size="11" font-weight="700">AFRIK FEU</text>
+                  <rect x="256" y="22" width="76" height="14" rx="4" fill="#FF5A1F"/>
+                  <text x="294" y="32" text-anchor="middle" fill="#FFFFFF" font-family="Plus Jakarta Sans, sans-serif" font-size="8" font-weight="600">Devis WhatsApp</text>
+
+                  <!-- Extinguisher card -->
+                  <rect x="30" y="60" width="96" height="134" rx="8" fill="#161A25" stroke="rgba(255,255,255,0.09)"/>
+                  <!-- Fire extinguisher icon -->
+                  <rect x="64" y="88" width="28" height="58" rx="8" fill="#FF5A1F"/>
+                  <rect x="72" y="76" width="12" height="12" rx="2" fill="#E5E7EB"/>
+                  <path d="M78 76 L94 72" stroke="#E5E7EB" stroke-width="2.5" stroke-linecap="round"/>
+                  <path d="M64 98 C54 102 54 126 54 134" stroke="#9CA3AF" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+                  <rect x="70" y="106" width="16" height="12" rx="2" fill="#FFFFFF" fill-opacity="0.9"/>
+                  <text x="78" y="170" text-anchor="middle" fill="#F4F4F6" font-family="Plus Jakarta Sans, sans-serif" font-size="9.5" font-weight="600">Extincteur CO2</text>
+                  <text x="78" y="183" text-anchor="middle" fill="#9CA3AF" font-family="JetBrains Mono, monospace" font-size="7.5">Norme EN3 · 5kg</text>
+
+                  <!-- Right product list -->
+                  <rect x="140" y="60" width="192" height="38" rx="7" fill="#161A25" stroke="rgba(255,255,255,0.08)"/>
+                  <text x="154" y="77" fill="#F4F4F6" font-family="Plus Jakarta Sans, sans-serif" font-size="10" font-weight="600">Poudre ABC · 6kg / 9kg</text>
+                  <text x="154" y="90" fill="#9CA3AF" font-family="Plus Jakarta Sans, sans-serif" font-size="8">Feux secs, liquides et gaz</text>
+
+                  <rect x="140" y="108" width="192" height="38" rx="7" fill="#161A25" stroke="rgba(255,255,255,0.08)"/>
+                  <text x="154" y="125" fill="#F4F4F6" font-family="Plus Jakarta Sans, sans-serif" font-size="10" font-weight="600">Eau Pulvérisée &amp; Mousse</text>
+                  <text x="154" y="138" fill="#9CA3AF" font-family="Plus Jakarta Sans, sans-serif" font-size="8">Bureaux, hôtels et entrepôts</text>
+
+                  <rect x="140" y="156" width="192" height="38" rx="7" fill="rgba(255,90,31,0.12)" stroke="rgba(255,90,31,0.45)"/>
+                  <text x="154" y="173" fill="#FF875B" font-family="Plus Jakarta Sans, sans-serif" font-size="10" font-weight="600">Maintenance &amp; Audit</text>
+                  <text x="154" y="186" fill="#D1D5DB" font-family="Plus Jakarta Sans, sans-serif" font-size="8">Vérification annuelle · Yaoundé</text>
+                </svg>
               </div>
-            </div>
+              <span class="project-inspect-hint" aria-hidden="true">Étude de cas ↗</span>
+            </button>
             <div class="project-body">
-              <span class="project-category">Site Vitrine &amp; Catalogue</span>
+              <div class="project-meta">
+                <span>Site Vitrine &amp; Catalogue</span>
+                <span aria-hidden="true">·</span>
+                <span>Sécurité Incendie</span>
+              </div>
               <h3 class="project-title">Afrik Feu et Services</h3>
-              <p class="project-desc">Site vitrine professionnel dédié à la sécurité incendie : présentation des équipements (extincteurs poudre, CO2, eau, mousse), services de maintenance et prise de devis rapide via WhatsApp.</p>
-              <div class="project-tech">
-                <span>HTML5 / CSS3</span>
-                <span>JavaScript</span>
-                <span>Responsive</span>
-                <span>WhatsApp API</span>
-              </div>
-              <div class="project-links">
-                <a href="https://afrikfeu-github-io.vercel.app" class="project-link" target="_blank" rel="noopener noreferrer">Site en ligne ↗</a>
-                <a href="https://github.com/samymichel-bit/afrikfeu.github.io" class="project-link" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+              <p class="project-desc">Site vitrine métier dédié à la sécurité incendie : catalogue d'extincteurs (poudre, CO2, eau, mousse), maintenance préventive et demande de devis directe via WhatsApp.</p>
+              <div class="project-stack">HTML5 / CSS3 · JavaScript · Responsive · WhatsApp API</div>
+              <div class="project-actions">
+                <button type="button" class="inline-link inline-link-accent" data-open-project="afrikfeu">Étude de cas →</button>
+                <a href="https://afrikfeu-github-io.vercel.app" class="inline-link" target="_blank" rel="noopener noreferrer">Site en ligne ↗</a>
+                <a href="https://github.com/samymichel-bit/afrikfeu.github.io" class="inline-link" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
               </div>
             </div>
           </article>
 
-          <!-- Projet 6 : Zangalewe -->
-          <article class="project-card reveal reveal-delay-2" data-category="web">
-            <div class="project-thumbnail p-zangalewe">
-              <div class="project-thumb-icon" aria-hidden="true">🍽️</div>
-              <div class="project-overlay">
-                <a href="projects/zangalewe.html" class="btn btn-primary btn-sm">Voir la démo</a>
+          <!-- 6. Zangalewe Bar-Lounge (Literal UI Preview: Restaurant Menu & Booking) -->
+          <article class="project-card" data-category="web" data-project-id="zangalewe">
+            <button type="button" class="project-media-btn" data-open-project="zangalewe" aria-label="Ouvrir l'étude de cas de Zangalewe Bar-Lounge">
+              <div class="project-svg-stage" aria-hidden="true">
+                <svg viewBox="0 0 360 225" fill="none">
+                  <rect x="14" y="14" width="332" height="197" rx="10" fill="#101116" stroke="rgba(255,255,255,0.12)"/>
+                  <text x="32" y="42" fill="#FF875B" font-family="Bricolage Grotesque, sans-serif" font-size="13" font-weight="700">ZANGALEWE</text>
+                  <text x="32" y="55" fill="#9CA3AF" font-family="Plus Jakarta Sans, sans-serif" font-size="8.5">Bar-Lounge &amp; Grill · Yaoundé</text>
+                  <rect x="240" y="29" width="90" height="22" rx="5" fill="#FF5A1F"/>
+                  <text x="285" y="43" text-anchor="middle" fill="#FFFFFF" font-family="Plus Jakarta Sans, sans-serif" font-size="8.5" font-weight="600">Réserver table</text>
+
+                  <!-- Menu list -->
+                  <line x1="32" y1="72" x2="328" y2="72" stroke="rgba(255,255,255,0.09)"/>
+                  <text x="32" y="92" fill="#F4F4F6" font-family="Plus Jakarta Sans, sans-serif" font-size="10.5" font-weight="600">Poisson Braisé Signature</text>
+                  <text x="32" y="105" fill="#8B90A0" font-family="Plus Jakarta Sans, sans-serif" font-size="8">Plantains mûrs, bâton de manioc, épices maison</text>
+                  <text x="328" y="95" text-anchor="end" fill="#FF875B" font-family="JetBrains Mono, monospace" font-size="10" font-weight="600">6 500 FCFA</text>
+
+                  <line x1="32" y1="118" x2="328" y2="118" stroke="rgba(255,255,255,0.07)"/>
+                  <text x="32" y="138" fill="#F4F4F6" font-family="Plus Jakarta Sans, sans-serif" font-size="10.5" font-weight="600">Poulet DG Royal</text>
+                  <text x="32" y="151" fill="#8B90A0" font-family="Plus Jakarta Sans, sans-serif" font-size="8">Légumes croquants, sauce réduite au gingembre</text>
+                  <text x="328" y="141" text-anchor="end" fill="#FF875B" font-family="JetBrains Mono, monospace" font-size="10" font-weight="600">8 000 FCFA</text>
+
+                  <line x1="32" y1="164" x2="328" y2="164" stroke="rgba(255,255,255,0.07)"/>
+                  <text x="32" y="184" fill="#F4F4F6" font-family="Plus Jakarta Sans, sans-serif" font-size="10.5" font-weight="600">Cocktail Bissap Passion</text>
+                  <text x="32" y="197" fill="#8B90A0" font-family="Plus Jakarta Sans, sans-serif" font-size="8">Infusion hibiscus, mangue fraîche, menthe</text>
+                  <text x="328" y="187" text-anchor="end" fill="#FF875B" font-family="JetBrains Mono, monospace" font-size="10" font-weight="600">3 500 FCFA</text>
+                </svg>
               </div>
-            </div>
+              <span class="project-inspect-hint" aria-hidden="true">Étude de cas ↗</span>
+            </button>
             <div class="project-body">
-              <span class="project-category">Site Vitrine Restaurant</span>
+              <div class="project-meta">
+                <span>Site Vitrine Restaurant</span>
+                <span aria-hidden="true">·</span>
+                <span>Démo Interactive</span>
+              </div>
               <h3 class="project-title">Zangalewe Bar-Lounge</h3>
-              <p class="project-desc">Maquette interactive pour un restaurant-lounge à Yaoundé : menu en ligne, galerie immersive et réservation directe via WhatsApp.</p>
-              <div class="project-tech">
-                <span>HTML / CSS / JS</span>
-                <span>Responsive</span>
-                <span>WhatsApp API</span>
-              </div>
-              <div class="project-links">
-                <a href="projects/zangalewe.html" class="project-link">Ouvrir la démo ↗</a>
+              <p class="project-desc">Expérience web pour un restaurant-lounge à Yaoundé : carte interactive filtrable, ambiance éditoriale nocturne et réservation instantanée via WhatsApp.</p>
+              <div class="project-stack">HTML / CSS / JS · Responsive · WhatsApp API</div>
+              <div class="project-actions">
+                <button type="button" class="inline-link inline-link-accent" data-open-project="zangalewe">Étude de cas →</button>
+                <a href="projects/zangalewe.html" class="inline-link">Ouvrir la démo ↗</a>
               </div>
             </div>
           </article>
 
-          <!-- Projet 7 : BetMind Pro (Démo) -->
-          <article class="project-card reveal" data-category="ai">
-            <div class="project-thumbnail p-betmind">
-              <div class="project-thumb-icon" aria-hidden="true">📈</div>
-              <div class="project-overlay">
-                <a href="projects/betmind-pro-v6-online.html" class="btn btn-primary btn-sm">Voir la démo</a>
+          <!-- 7. BetMind Pro (Literal UI Preview: Sports Stats Dashboard) -->
+          <article class="project-card" data-category="ai" data-project-id="betmind">
+            <button type="button" class="project-media-btn" data-open-project="betmind" aria-label="Ouvrir l'étude de cas de BetMind Pro">
+              <div class="project-svg-stage" aria-hidden="true">
+                <svg viewBox="0 0 360 225" fill="none">
+                  <rect x="14" y="14" width="332" height="197" rx="10" fill="#0E1119" stroke="rgba(255,255,255,0.12)"/>
+                  <text x="30" y="38" fill="#F4F4F6" font-family="Bricolage Grotesque, sans-serif" font-size="11" font-weight="700">BetMind Analytics</text>
+                  <text x="330" y="38" text-anchor="end" fill="#9CA3AF" font-family="JetBrains Mono, monospace" font-size="8.5">Ligue 1 · Premier League</text>
+
+                  <!-- Match row -->
+                  <rect x="30" y="52" width="300" height="52" rx="7" fill="#151926" stroke="rgba(255,255,255,0.08)"/>
+                  <text x="44" y="72" fill="#F4F4F6" font-family="Plus Jakarta Sans, sans-serif" font-size="10" font-weight="600">Arsenal vs Liverpool</text>
+                  <text x="316" y="72" text-anchor="end" fill="#FF5A1F" font-family="JetBrains Mono, monospace" font-size="10" font-weight="600">68% Conf.</text>
+                  <rect x="44" y="84" width="272" height="7" rx="3.5" fill="rgba(255,255,255,0.1)"/>
+                  <rect x="44" y="84" width="185" height="7" rx="3.5" fill="#FF5A1F"/>
+
+                  <!-- Mini chart -->
+                  <rect x="30" y="116" width="186" height="80" rx="7" fill="#151926" stroke="rgba(255,255,255,0.08)"/>
+                  <text x="42" y="134" fill="#9CA3AF" font-family="Plus Jakarta Sans, sans-serif" font-size="8.5">Tendance 10 derniers matchs</text>
+                  <polyline points="42,180 72,166 102,172 132,150 162,156 198,138" stroke="#FF5A1F" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+                  <circle cx="198" cy="138" r="3.5" fill="#FF5A1F"/>
+
+                  <!-- Stat box -->
+                  <rect x="228" y="116" width="102" height="80" rx="7" fill="#151926" stroke="rgba(255,255,255,0.08)"/>
+                  <text x="240" y="136" fill="#9CA3AF" font-family="Plus Jakarta Sans, sans-serif" font-size="8.5">Expected Goals</text>
+                  <text x="240" y="164" fill="#F4F4F6" font-family="JetBrains Mono, monospace" font-size="18" font-weight="700">2.14</text>
+                  <text x="240" y="182" fill="#22C55E" font-family="JetBrains Mono, monospace" font-size="8.5">+14.2% forme</text>
+                </svg>
               </div>
-            </div>
+              <span class="project-inspect-hint" aria-hidden="true">Étude de cas ↗</span>
+            </button>
             <div class="project-body">
-              <span class="project-category">Prototype Dashboard</span>
+              <div class="project-meta">
+                <span>Prototype Dashboard</span>
+                <span aria-hidden="true">·</span>
+                <span>Démo Interactive</span>
+              </div>
               <h3 class="project-title">BetMind Pro (Démo UI)</h3>
-              <p class="project-desc">Interface de démonstration pour l'analyse statistique sportive avec tableau de bord interactif, filtrage et notifications toast.</p>
-              <div class="project-tech">
-                <span>JavaScript</span>
-                <span>Dashboard UI</span>
-                <span>Mode Démo</span>
-              </div>
-              <div class="project-links">
-                <a href="projects/betmind-pro-v6-online.html" class="project-link">Ouvrir la démo ↗</a>
+              <p class="project-desc">Interface interactive d'analyse statistique sportive avec filtres multi-ligues, indicateurs tabulaires et système de notifications temps réel.</p>
+              <div class="project-stack">JavaScript · Dashboard UI · Mode Démo</div>
+              <div class="project-actions">
+                <button type="button" class="inline-link inline-link-accent" data-open-project="betmind">Étude de cas →</button>
+                <a href="projects/betmind-pro-v6-online.html" class="inline-link">Ouvrir la démo ↗</a>
               </div>
             </div>
           </article>
 
-          <!-- Projet 8 : E-commerce Demo -->
-          <article class="project-card reveal reveal-delay-1" data-category="web">
-            <div class="project-thumbnail p-ecommerce">
-              <div class="project-thumb-icon" aria-hidden="true">🛒</div>
-              <div class="project-overlay">
-                <a href="projects/ecommerce-demo.html" class="btn btn-primary btn-sm">Voir la démo</a>
+          <!-- 8. Boutique Express (FCFA) (Literal UI Preview: E-Commerce Shop + Cart) -->
+          <article class="project-card featured" data-category="web" data-project-id="ecommerce">
+            <button type="button" class="project-media-btn" data-open-project="ecommerce" aria-label="Ouvrir l'étude de cas de Boutique Express (FCFA)">
+              <div class="project-svg-stage" aria-hidden="true">
+                <svg viewBox="0 0 600 225" fill="none">
+                  <rect x="16" y="14" width="568" height="197" rx="10" fill="#0F121A" stroke="rgba(255,255,255,0.12)"/>
+                  <text x="34" y="38" fill="#F4F4F6" font-family="Bricolage Grotesque, sans-serif" font-size="12" font-weight="700">Boutique Express · Catalogue FCFA</text>
+                  <line x1="16" y1="50" x2="584" y2="50" stroke="rgba(255,255,255,0.08)"/>
+
+                  <!-- Product 1 -->
+                  <rect x="34" y="64" width="152" height="132" rx="8" fill="#161A25" stroke="rgba(255,255,255,0.09)"/>
+                  <rect x="46" y="76" width="128" height="58" rx="5" fill="#1F2433"/>
+                  <circle cx="110" cy="105" r="16" stroke="#FF875B" stroke-width="2"/>
+                  <text x="46" y="153" fill="#F4F4F6" font-family="Plus Jakarta Sans, sans-serif" font-size="10" font-weight="600">Casque Audio Pro</text>
+                  <text x="46" y="169" fill="#FF875B" font-family="JetBrains Mono, monospace" font-size="9.5" font-weight="600">28 500 FCFA</text>
+                  <text x="172" y="185" text-anchor="end" fill="#9CA3AF" font-family="Plus Jakarta Sans, sans-serif" font-size="8">+ Panier</text>
+
+                  <!-- Product 2 -->
+                  <rect x="200" y="64" width="152" height="132" rx="8" fill="#161A25" stroke="rgba(255,90,31,0.55)"/>
+                  <rect x="212" y="76" width="128" height="58" rx="5" fill="rgba(255,90,31,0.12)"/>
+                  <rect x="256" y="88" width="40" height="34" rx="8" stroke="#FF5A1F" stroke-width="2"/>
+                  <text x="212" y="153" fill="#F4F4F6" font-family="Plus Jakarta Sans, sans-serif" font-size="10" font-weight="600">Montre Connectée</text>
+                  <text x="212" y="169" fill="#FF875B" font-family="JetBrains Mono, monospace" font-size="9.5" font-weight="600">35 000 FCFA</text>
+                  <text x="338" y="185" text-anchor="end" fill="#22C55E" font-family="Plus Jakarta Sans, sans-serif" font-size="8">Ajouté ✓</text>
+
+                  <!-- Checkout Cart -->
+                  <rect x="370" y="64" width="196" height="132" rx="8" fill="#141822" stroke="rgba(255,255,255,0.12)"/>
+                  <text x="386" y="86" fill="#F4F4F6" font-family="Plus Jakarta Sans, sans-serif" font-size="10.5" font-weight="700">Votre Panier (2)</text>
+                  <text x="386" y="108" fill="#9CA3AF" font-family="Plus Jakarta Sans, sans-serif" font-size="8.5">Montre Connectée × 1</text>
+                  <text x="550" y="108" text-anchor="end" fill="#F4F4F6" font-family="JetBrains Mono, monospace" font-size="8.5">35 000</text>
+                  <text x="386" y="124" fill="#9CA3AF" font-family="Plus Jakarta Sans, sans-serif" font-size="8.5">Casque Audio × 1</text>
+                  <text x="550" y="124" text-anchor="end" fill="#F4F4F6" font-family="JetBrains Mono, monospace" font-size="8.5">28 500</text>
+                  <line x1="386" y1="136" x2="550" y2="136" stroke="rgba(255,255,255,0.1)"/>
+                  <text x="386" y="152" fill="#F4F4F6" font-family="Plus Jakarta Sans, sans-serif" font-size="9.5" font-weight="700">Total</text>
+                  <text x="550" y="152" text-anchor="end" fill="#FF875B" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700">63 500 FCFA</text>
+                  <rect x="386" y="162" width="164" height="24" rx="5" fill="#FF5A1F"/>
+                  <text x="468" y="177" text-anchor="middle" fill="#FFFFFF" font-family="Plus Jakarta Sans, sans-serif" font-size="8.5" font-weight="600">Commander sur WhatsApp →</text>
+                </svg>
               </div>
-            </div>
+              <span class="project-inspect-hint" aria-hidden="true">Étude de cas ↗</span>
+            </button>
             <div class="project-body">
-              <span class="project-category">E-commerce Léger</span>
-              <h3 class="project-title">Boutique Express (FCFA)</h3>
-              <p class="project-desc">Boutique en ligne mobile-first avec catalogue filtrable, panier dynamique en FCFA et finalisation de commande directe via WhatsApp.</p>
-              <div class="project-tech">
-                <span>HTML / CSS / JS</span>
-                <span>Mobile-first</span>
-                <span>WhatsApp Checkout</span>
+              <div class="project-meta">
+                <span>E-commerce Léger</span>
+                <span aria-hidden="true">·</span>
+                <span>Checkout WhatsApp</span>
+                <span aria-hidden="true">·</span>
+                <span>Démo Interactive</span>
               </div>
-              <div class="project-links">
-                <a href="projects/ecommerce-demo.html" class="project-link">Ouvrir la démo ↗</a>
+              <h3 class="project-title">Boutique Express (FCFA)</h3>
+              <p class="project-desc">Boutique mobile-first optimisée pour les connexions locales : catalogue filtrable, panier dynamique calculé en FCFA et finalisation directe de commande via WhatsApp Business.</p>
+              <div class="project-stack">HTML / CSS / JS · Mobile-first · Panier FCFA · WhatsApp Checkout</div>
+              <div class="project-actions">
+                <button type="button" class="inline-link inline-link-accent" data-open-project="ecommerce">Étude de cas →</button>
+                <a href="projects/ecommerce-demo.html" class="inline-link">Ouvrir la démo ↗</a>
               </div>
             </div>
           </article>
@@ -579,202 +560,289 @@
       </div>
     </section>
 
-    <!-- ═══════════════ 5. SOLUTIONS IA & AUTOMATISATION ═══════════════ -->
-    <section id="ai-solutions" class="bg-alt" tabindex="-1">
+    <!-- ═══════════════ 3. EXPERTISE & STACK TECHNIQUE ═══════════════ -->
+    <section class="section section-alt" id="expertise" tabindex="-1">
       <div class="container">
-        <div class="ai-grid">
-          <div class="ai-content reveal">
-            <span class="section-label">Automatisation &amp; IA</span>
-            <h2 class="section-title">Connectez vos outils, automatisez vos échanges</h2>
-            <p class="section-sub">
-              J'intègre des workflows n8n, des APIs WhatsApp Business et des modèles IA pour supprimer les saisies manuelles, qualifier vos demandes clients et synchroniser vos bases de données.
+        <div class="section-head">
+          <div class="section-head-copy">
+            <span class="kicker"><span class="kicker-accent">02.</span> Expertise &amp; Services</span>
+            <h2 class="section-title">Une chaîne d'ingénierie cohérente, du serveur à l'interface</h2>
+            <p class="section-lead">Pas de sur-ingénierie inutile : des architectures Python et JavaScript propres, conteneurisées et pensées pour rester rapides sur le terrain.</p>
+          </div>
+        </div>
+
+        <div class="expertise-layout">
+          <div class="services-list">
+            <div class="service-row">
+              <div class="service-index">01.</div>
+              <div>
+                <h3>Applications Web Full-Stack &amp; SaaS</h3>
+                <p>Conception de bout en bout de plateformes métiers : modélisation PostgreSQL, APIs Django / FastAPI / Flask, files asynchrones Redis + Celery et interfaces React ou Next.js.</p>
+                <div class="service-meta">Python · Django / FastAPI · PostgreSQL · React / Next.js</div>
+              </div>
+            </div>
+
+            <div class="service-row">
+              <div class="service-index">02.</div>
+              <div>
+                <h3>APIs Backend, Sécurité &amp; Traitement Async</h3>
+                <p>Développement d'APIs REST structurées (JWT, validation stricte, pagination, webhooks) avec tâches de fond fiables et intégration de paiements locaux (Mobile Money).</p>
+                <div class="service-meta">Django REST · FastAPI · Redis &amp; Celery · JWT Auth</div>
+              </div>
+            </div>
+
+            <div class="service-row">
+              <div class="service-index">03.</div>
+              <div>
+                <h3>Automatisation n8n, WhatsApp &amp; Agents IA</h3>
+                <p>Orchestration de workflows n8n, bots WhatsApp Business, synchronisation CRM/PostgreSQL et connecteurs LLM pour automatiser vos flux commerciaux.</p>
+                <div class="service-meta">n8n · WhatsApp Business API · Webhooks · LLM / Gemini</div>
+              </div>
+            </div>
+
+            <div class="service-row">
+              <div class="service-index">04.</div>
+              <div>
+                <h3>Sites Vitrines, E-commerce Léger &amp; Déploiement</h3>
+                <p>Interfaces ultra-rapides mobile-first, SEO soigné, tunnels WhatsApp Checkout et mise en production reproductible sous Docker, Nginx et GitHub.</p>
+                <div class="service-meta">HTML5 / CSS3 / JS · Tailwind · Docker Compose · Nginx</div>
+              </div>
+            </div>
+          </div>
+
+          <aside class="stack-panel" aria-label="Stack technique détaillée">
+            <h3 class="stack-panel-title">Architecture &amp; Stack Technique</h3>
+            <p class="stack-panel-sub">Les briques que j'utilise au quotidien pour livrer des produits maintenables et reproductibles.</p>
+
+            <div class="stack-group">
+              <div class="stack-group-label">Backend &amp; Données</div>
+              <div class="stack-group-items">
+                Python<span class="stack-sep">·</span>Django &amp; DRF<span class="stack-sep">·</span>FastAPI<span class="stack-sep">·</span>Flask<span class="stack-sep">·</span>PostgreSQL<span class="stack-sep">·</span>APIs REST
+              </div>
+            </div>
+
+            <div class="stack-group">
+              <div class="stack-group-label">Frontend &amp; Expérience</div>
+              <div class="stack-group-items">
+                HTML5 / CSS3<span class="stack-sep">·</span>JavaScript / TypeScript<span class="stack-sep">·</span>React<span class="stack-sep">·</span>Next.js<span class="stack-sep">·</span>Tailwind CSS
+              </div>
+            </div>
+
+            <div class="stack-group">
+              <div class="stack-group-label">Infrastructure &amp; Asynchrone</div>
+              <div class="stack-group-items">
+                Docker &amp; Compose<span class="stack-sep">·</span>Redis<span class="stack-sep">·</span>Celery<span class="stack-sep">·</span>Nginx<span class="stack-sep">·</span>Git &amp; GitHub
+              </div>
+            </div>
+
+            <div class="stack-group">
+              <div class="stack-group-label">Automatisation &amp; IA</div>
+              <div class="stack-group-items">
+                n8n<span class="stack-sep">·</span>WhatsApp Business API<span class="stack-sep">·</span>Webhooks<span class="stack-sep">·</span>Agents LLM (Gemini / Mistral)
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════ 4. AUTOMATISATION & IA (INTERACTIVE PIPELINE EXPLORER) ═══════════════ -->
+    <section class="section" id="automation" tabindex="-1">
+      <div class="container">
+        <div class="automation-grid">
+          <div>
+            <span class="kicker"><span class="kicker-accent">03.</span> Automatisation &amp; IA</span>
+            <h2 class="section-title">Connectez vos outils, supprimez les tâches répétitives</h2>
+            <p class="section-lead">
+              J'assemble des workflows n8n, des APIs Python et WhatsApp Business pour qualifier automatiquement vos demandes, synchroniser PostgreSQL et répondre à vos clients sans latence.
             </p>
-            <ul class="ai-features">
+
+            <ul class="automation-points">
               <li>
-                <span class="ai-check" aria-hidden="true">✓</span>
-                <div>
-                  <strong>Workflows n8n &amp; Webhooks</strong>
-                  <p>Synchronisation entre formulaires, CRM, Google Sheets, bases PostgreSQL et notifications.</p>
-                </div>
+                <strong>Workflows n8n &amp; Webhooks sécurisés</strong>
+                <p>Connexion directe entre formulaires web, CRM, feuilles de calcul, PostgreSQL et alertes instantanées.</p>
               </li>
               <li>
-                <span class="ai-check" aria-hidden="true">✓</span>
-                <div>
-                  <strong>Intégrations &amp; Bots WhatsApp</strong>
-                  <p>Prise de commande, confirmation de rendez-vous et réponses automatisées 24h/24.</p>
-                </div>
+                <strong>Bots &amp; Notifications WhatsApp Business</strong>
+                <p>Prise de commande, confirmation de rendez-vous et suivi client automatisé 24h/24 sur le canal le plus utilisé.</p>
               </li>
               <li>
-                <span class="ai-check" aria-hidden="true">✓</span>
-                <div>
-                  <strong>Assistants IA &amp; APIs Python</strong>
-                  <p>Connecteurs FastAPI / Flask avec modèles LLM pour le support, l'analyse ou la génération de documents.</p>
-                </div>
+                <strong>Connecteurs IA &amp; APIs Python</strong>
+                <p>Services FastAPI / Flask reliés aux modèles LLM pour l'analyse documentaire, le tri de leads ou l'assistance métier.</p>
               </li>
             </ul>
-            <a href="#contact" class="btn btn-primary" style="margin-top:2rem;">Automatiser un processus</a>
+
+            <div style="margin-top: 28px;">
+              <a href="#contact" class="btn btn-primary">Automatiser un processus</a>
+            </div>
           </div>
-          <div class="ai-visual reveal reveal-delay-1" aria-hidden="true">
-            <div class="ai-chat-mockup">
-              <div class="ai-chat-header">
-                <div class="ai-avatar">🤖</div>
-                <div>
-                  <div class="ai-name">Workflow n8n + WhatsApp</div>
-                  <div class="ai-status">Actif • Webhook connecté</div>
-                </div>
+
+          <div class="pipeline-card" aria-label="Explorateur interactif de workflows d'automatisation">
+            <div class="pipeline-tabs" role="tablist" aria-label="Choisir un scénario d'automatisation">
+              <button type="button" class="pipeline-tab active" role="tab" aria-selected="true" data-pipeline="lead">Lead → PostgreSQL → WhatsApp</button>
+              <button type="button" class="pipeline-tab" role="tab" aria-selected="false" data-pipeline="commerce">Commande E-commerce</button>
+              <button type="button" class="pipeline-tab" role="tab" aria-selected="false" data-pipeline="support">Agent IA &amp; CRM</button>
+            </div>
+
+            <div class="pipeline-steps" id="pipelineSteps" aria-live="polite"></div>
+
+            <pre class="pipeline-payload" id="pipelinePayload" aria-label="Exemple de charge utile JSON"></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════ 5. À PROPOS & MÉTHODOLOGIE ═══════════════ -->
+    <section class="section section-alt" id="about" tabindex="-1">
+      <div class="container">
+        <div class="about-split">
+          <aside class="identity-card">
+            <div class="identity-monogram-wrap">
+              <img src="images/hacksam-logo.svg" alt="Logo HackSam" class="identity-monogram" width="58" height="58">
+              <div>
+                <div class="identity-name">Samy Michel</div>
+                <div class="identity-role">Fondateur · HackSam Digital Solutions</div>
               </div>
-              <div class="ai-chat-body">
-                <div class="ai-msg bot">Bonjour 👋 Souhaitez-vous automatiser vos prises de rendez-vous ou commandes ?</div>
-                <div class="ai-msg user">Oui, relier mon formulaire web à WhatsApp et PostgreSQL.</div>
-                <div class="ai-msg bot">Compris : Webhook FastAPI → validation → enregistrement PostgreSQL → notification WhatsApp automatique.</div>
-                <div class="ai-msg user">Parfait, lançons le prototype !</div>
+            </div>
+
+            <dl class="identity-facts">
+              <div class="identity-fact">
+                <dt>Base</dt>
+                <dd>Yaoundé, Cameroun</dd>
               </div>
-              <div class="ai-chat-input">
-                <span>Workflow prêt à déployer...</span>
-                <span class="ai-send">➤</span>
+              <div class="identity-fact">
+                <dt>Spécialité</dt>
+                <dd>Full-Stack Python, Web &amp; IA</dd>
               </div>
+              <div class="identity-fact">
+                <dt>Collaboration</dt>
+                <dd>Remote &amp; sur site</dd>
+              </div>
+              <div class="identity-fact">
+                <dt>Langues</dt>
+                <dd>Français · Anglais technique</dd>
+              </div>
+            </dl>
+          </aside>
+
+          <div class="about-prose">
+            <span class="kicker"><span class="kicker-accent">04.</span> À propos</span>
+            <h2 class="section-title">De la logique serveur à l'expérience utilisateur</h2>
+            <p>
+              Je suis <strong>Samy Michel</strong>, développeur full-stack basé à Yaoundé et fondateur de <strong>HackSam Digital Solutions</strong>. J'interviens sur l'ensemble du cycle technique : conception de bases PostgreSQL, APIs REST en Python, orchestration asynchrone Redis/Celery, interfaces web responsives et automatisations métiers.
+            </p>
+            <p>
+              Mes réalisations couvrent des plateformes d'emploi flexible (<strong>BOZA</strong>), des outils académiques scientifiques avec paiement mobile (<strong>EduDoc</strong>), des SaaS par abonnement (<strong>PRO1X</strong>) et des interfaces IA chiffrées côté client (<strong>HackSamAI</strong>).
+            </p>
+
+            <div class="principles-grid">
+              <div class="principle">
+                <h4>Architecture propre</h4>
+                <p>Séparation nette entre logique métier, données et interface pour un code qui reste lisible et évolutif.</p>
+              </div>
+              <div class="principle">
+                <h4>Prêt pour la production</h4>
+                <p>Git rigoureux, variables d'environnement isolées et conteneurs Docker reproductibles.</p>
+              </div>
+              <div class="principle">
+                <h4>Pensé pour le terrain</h4>
+                <p>Interfaces légères mobile-first et intégrations natives WhatsApp &amp; Mobile Money.</p>
+              </div>
+              <div class="principle">
+                <h4>Zéro sur-ingénierie</h4>
+                <p>La stack la plus directe, robuste et maintenable pour répondre exactement à votre besoin.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="process-block" id="process">
+          <span class="kicker"><span class="kicker-accent">05.</span> Méthodologie</span>
+          <h2 class="section-title">Six étapes claires, du cadrage au suivi</h2>
+          <div class="process-grid">
+            <div class="process-step">
+              <div class="process-num">01</div>
+              <h4>Analyse</h4>
+              <p>Objectifs métiers, contraintes techniques et périmètre précis de la première version.</p>
+            </div>
+            <div class="process-step">
+              <div class="process-num">02</div>
+              <h4>Architecture</h4>
+              <p>Schéma PostgreSQL, choix de stack (Django, FastAPI, Next.js) et maquettes UI.</p>
+            </div>
+            <div class="process-step">
+              <div class="process-num">03</div>
+              <h4>Développement</h4>
+              <p>Itérations courtes, commits atomiques sur GitHub et démos intermédiaires.</p>
+            </div>
+            <div class="process-step">
+              <div class="process-num">04</div>
+              <h4>Tests</h4>
+              <p>Vérification des APIs, contrôle responsive mobile/desktop et audit sécurité.</p>
+            </div>
+            <div class="process-step">
+              <div class="process-num">05</div>
+              <h4>Déploiement</h4>
+              <p>Mise en ligne (Docker, Vercel ou VPS), HTTPS et documentation technique.</p>
+            </div>
+            <div class="process-step">
+              <div class="process-num">06</div>
+              <h4>Suivi</h4>
+              <p>Maintenance corrective, monitoring et évolutions fonctionnelles ciblées.</p>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ═══════════════ 6. POURQUOI HACKSAM ═══════════════ -->
-    <section id="why-us" tabindex="-1">
+    <!-- ═══════════════ 6. CONTACT ═══════════════ -->
+    <section class="section" id="contact" tabindex="-1">
       <div class="container">
-        <div class="section-header reveal">
-          <span class="section-label">Engagements</span>
-          <h2 class="section-title">Une approche orientée fiabilité</h2>
-        </div>
-        <div class="why-grid">
-          <div class="why-card reveal">
-            <div class="why-num">01</div>
-            <h4>Code propre et structuré</h4>
-            <p>Séparation claire entre logique métier, accès aux données et interface pour faciliter la maintenance.</p>
-          </div>
-          <div class="why-card reveal reveal-delay-1">
-            <div class="why-num">02</div>
-            <h4>Environnements reproductibles</h4>
-            <p>Utilisation systématique de Git, variables d'environnement et Docker pour éviter les surprises en production.</p>
-          </div>
-          <div class="why-card reveal reveal-delay-2">
-            <div class="why-num">03</div>
-            <h4>Performance &amp; Mobile-First</h4>
-            <p>Interfaces légères et responsives, pensées pour rester rapides même sur connexion mobile.</p>
-          </div>
-          <div class="why-card reveal reveal-delay-3">
-            <div class="why-num">04</div>
-            <h4>Solutions adaptées au besoin</h4>
-            <p>Pas de sur-ingénierie inutile : la technologie la plus simple et robuste pour votre cas d'usage.</p>
-          </div>
-        </div>
-      </div>
-    </section>
+        <div class="contact-grid">
+          <div>
+            <span class="kicker"><span class="kicker-accent">06.</span> Contact</span>
+            <h2 class="section-title">Lançons votre prochain produit digital</h2>
+            <p class="section-lead">
+              Un projet web, une API Python, une plateforme SaaS ou une automatisation n8n / WhatsApp à bâtir ? Écrivez-moi directement ou décrivez votre besoin via le formulaire.
+            </p>
 
-    <!-- ═══════════════ 7. PROCESSUS ═══════════════ -->
-    <section id="process" class="bg-alt" tabindex="-1">
-      <div class="container">
-        <div class="section-header reveal">
-          <span class="section-label">Méthodologie</span>
-          <h2 class="section-title">Comment se déroule un projet</h2>
-          <p class="section-sub">Un cycle clair et transparent, du cahier des charges jusqu'au suivi après mise en ligne.</p>
-        </div>
-        <div class="process-timeline reveal">
-          <div class="process-step">
-            <div class="step-marker">01</div>
-            <h4>Analyse</h4>
-            <p>Compréhension de vos objectifs, contraintes techniques et périmètre fonctionnel.</p>
-          </div>
-          <div class="process-step">
-            <div class="step-marker">02</div>
-            <h4>Architecture</h4>
-            <p>Modèle de données, choix de stack (Django, FastAPI, Next.js…) et maquettage UI.</p>
-          </div>
-          <div class="process-step">
-            <div class="step-marker">03</div>
-            <h4>Développement</h4>
-            <p>Itérations courtes, commits propres sur GitHub et points d'avancement réguliers.</p>
-          </div>
-          <div class="process-step">
-            <div class="step-marker">04</div>
-            <h4>Tests</h4>
-            <p>Vérification des APIs, tests responsives mobile/desktop et contrôle de sécurité.</p>
-          </div>
-          <div class="process-step">
-            <div class="step-marker">05</div>
-            <h4>Déploiement</h4>
-            <p>Mise en production (Docker / Vercel / VPS), configuration HTTPS et documentation.</p>
-          </div>
-          <div class="process-step">
-            <div class="step-marker">06</div>
-            <h4>Suivi</h4>
-            <p>Maintenance corrective, mises à jour et évolutions fonctionnelles.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ═══════════════ 8. CTA ═══════════════ -->
-    <section id="cta" tabindex="-1">
-      <div class="container">
-        <div class="cta-box reveal">
-          <h2>Un projet web, une API ou une automatisation à lancer ?</h2>
-          <p>Discutons de vos objectifs techniques et préparons une première version concrète.</p>
-          <div class="cta-actions">
-            <a href="https://wa.me/237657150570?text=Bonjour%20Samy%20(HackSam)%2C%20je%20souhaite%20discuter%20d%27un%20projet%20digital." class="btn btn-primary btn-lg" target="_blank" rel="noopener noreferrer">
-              Discuter sur WhatsApp
-            </a>
-            <a href="#contact" class="btn btn-outline btn-lg">Envoyer un message</a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ═══════════════ 9. CONTACT ═══════════════ -->
-    <section id="contact" tabindex="-1">
-      <div class="container">
-        <div class="contact-wrap">
-          <div class="contact-info reveal">
-            <span class="section-label">Contact</span>
-            <h2 class="section-title">Travaillons ensemble</h2>
-            <p class="section-sub">Disponible pour des missions freelance, le développement d'applications web/API ou l'automatisation de vos processus.</p>
-
-            <div class="contact-channels">
-              <a href="https://wa.me/237657150570" class="channel-item" target="_blank" rel="noopener noreferrer">
-                <div class="channel-icon" aria-hidden="true">💬</div>
-                <div>
-                  <div class="channel-label">WhatsApp</div>
-                  <div class="channel-value">+237 657 15 05 70</div>
+            <div class="channel-list">
+              <div class="channel-row">
+                <div class="channel-meta">
+                  <span class="channel-label">WhatsApp Direct</span>
+                  <a href="https://wa.me/237657150570?text=Bonjour%20Samy%20(HackSam)%2C%20je%20souhaite%20discuter%20d%27un%20projet%20digital." class="channel-value" target="_blank" rel="noopener noreferrer">+237 657 15 05 70 ↗</a>
                 </div>
-              </a>
-              <a href="mailto:hacksamviery@gmail.com" class="channel-item">
-                <div class="channel-icon" aria-hidden="true">✉️</div>
-                <div>
-                  <div class="channel-label">Email</div>
-                  <div class="channel-value">hacksamviery@gmail.com</div>
+                <a href="https://wa.me/237657150570?text=Bonjour%20Samy%20(HackSam)%2C%20je%20souhaite%20discuter%20d%27un%20projet%20digital." class="btn btn-secondary btn-sm" target="_blank" rel="noopener noreferrer">Discuter</a>
+              </div>
+
+              <div class="channel-row">
+                <div class="channel-meta">
+                  <span class="channel-label">Email</span>
+                  <a href="mailto:hacksamviery@gmail.com" class="channel-value">hacksamviery@gmail.com</a>
                 </div>
-              </a>
-              <a href="https://github.com/samymichel-bit" class="channel-item" target="_blank" rel="noopener noreferrer">
-                <div class="channel-icon" aria-hidden="true">🐙</div>
-                <div>
-                  <div class="channel-label">GitHub</div>
-                  <div class="channel-value">github.com/samymichel-bit</div>
+                <button type="button" class="copy-btn" id="copyEmailBtn" data-copy="hacksamviery@gmail.com">Copier</button>
+              </div>
+
+              <div class="channel-row">
+                <div class="channel-meta">
+                  <span class="channel-label">GitHub</span>
+                  <a href="https://github.com/samymichel-bit" class="channel-value" target="_blank" rel="noopener noreferrer">github.com/samymichel-bit ↗</a>
                 </div>
-              </a>
-              <div class="channel-item">
-                <div class="channel-icon" aria-hidden="true">📍</div>
-                <div>
-                  <div class="channel-label">Localisation</div>
-                  <div class="channel-value">Yaoundé, Cameroun</div>
+              </div>
+
+              <div class="channel-row">
+                <div class="channel-meta">
+                  <span class="channel-label">Localisation</span>
+                  <span class="channel-value">Yaoundé, Cameroun</span>
                 </div>
               </div>
             </div>
           </div>
 
-          <div class="contact-form-wrap reveal reveal-delay-1" id="contact-form-wrap">
-            <form class="contact-form" id="contactForm" novalidate>
-              <h3>Envoyer un message</h3>
-              <div class="form-row">
+          <div class="contact-form-card" id="contact-form-wrap">
+            <h3>Décrire votre projet</h3>
+            <form id="contactForm" novalidate>
+              <div class="form-grid-2">
                 <div class="form-group">
                   <label for="fname">Prénom *</label>
                   <input type="text" id="fname" name="fname" required autocomplete="given-name" placeholder="Votre prénom">
@@ -784,12 +852,14 @@
                   <input type="text" id="lname" name="lname" autocomplete="family-name" placeholder="Votre nom">
                 </div>
               </div>
+
               <div class="form-group">
                 <label for="email">Email *</label>
                 <input type="email" id="email" name="email" required autocomplete="email" placeholder="votre@email.com">
               </div>
+
               <div class="form-group">
-                <label for="service">Service souhaité</label>
+                <label for="service">Type de projet</label>
                 <select id="service" name="service">
                   <option value="">Choisir un service...</option>
                   <option value="Application web Full-Stack">Application web Full-Stack (Django / FastAPI / React)</option>
@@ -800,21 +870,24 @@
                   <option value="Autre">Autre demande</option>
                 </select>
               </div>
+
               <div class="form-group">
                 <label for="message">Message *</label>
-                <textarea id="message" name="message" required placeholder="Décrivez brièvement votre projet, vos objectifs et vos délais..."></textarea>
+                <textarea id="message" name="message" required placeholder="Présentez brièvement votre projet, vos objectifs et l'échéance souhaitée..."></textarea>
               </div>
-              <button type="submit" class="btn btn-primary form-submit">
+
+              <button type="submit" class="btn btn-primary form-submit" id="submitBtn">
                 Envoyer le message
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
               </button>
             </form>
+
             <div class="form-alert" id="form-alert" role="alert" aria-live="assertive">
-              ❌ Erreur lors de l'envoi. Veuillez réessayer ou me contacter directement sur
+              Impossible d'envoyer le message pour le moment. Réessayez ou contactez-moi directement sur
               <a href="https://wa.me/237657150570" target="_blank" rel="noopener noreferrer">WhatsApp</a>.
             </div>
-            <div id="form-success" role="status" aria-live="polite">
-              ✅ Merci ! Votre message a été envoyé avec succès. Je vous répondrai dans les plus brefs délais.
+            <div class="form-success" id="form-success" role="status" aria-live="polite">
+              Message envoyé avec succès. Je reviendrai vers vous sous 24h.
             </div>
           </div>
         </div>
@@ -824,22 +897,70 @@
   </main>
 
   <!-- ═══════════════ FOOTER ═══════════════ -->
-  <footer>
+  <footer class="site-footer">
     <div class="container footer-inner">
-      <div class="footer-brand">
-        <div class="footer-logo">Hack<span>Sam</span></div>
-        <p class="footer-tagline">Samy Michel — Full-Stack Python, Web &amp; Automatisation.</p>
+      <div class="footer-left">
+        <a href="#hero" class="nav-brand" aria-label="HackSam — Retour en haut">
+          <img src="images/hacksam-logo.svg" alt="" class="brand-mark" width="28" height="28">
+          <span>Hack<span class="brand-wordmark-accent">Sam</span></span>
+        </a>
+        <span class="footer-copy">© 2026 HackSam Digital Solutions</span>
       </div>
-      <ul class="footer-nav">
-        <li><a href="#about">À propos</a></li>
-        <li><a href="#competences">Compétences</a></li>
-        <li><a href="#projects">Projets</a></li>
-        <li><a href="#contact">Contact</a></li>
-        <li><a href="https://github.com/samymichel-bit" target="_blank" rel="noopener noreferrer">GitHub</a></li>
-      </ul>
-      <div class="footer-copy">© 2026 HackSam Digital Solutions. Tous droits réservés.</div>
+
+      <div class="footer-right">
+        <ul class="footer-nav">
+          <li><a href="#projects">Projets</a></li>
+          <li><a href="#expertise">Expertise</a></li>
+          <li><a href="#about">À propos</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a href="https://github.com/samymichel-bit" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+        </ul>
+        <button type="button" class="theme-toggle" data-theme-toggle aria-label="Basculer entre le thème sombre et le thème clair">
+          <span data-theme-label>Mode clair</span>
+        </button>
+      </div>
     </div>
   </footer>
+
+  <!-- ═══════════════ CASE-STUDY LIGHTBOX MODAL ═══════════════ -->
+  <div class="modal-backdrop" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div class="modal-kicker" id="modalKicker"></div>
+        <button type="button" class="modal-close" id="modalClose" aria-label="Fermer l'étude de cas">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 6L6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+      <div class="modal-hero-visual" id="modalVisual"></div>
+      <div class="modal-body">
+        <h3 class="modal-title" id="modalTitle"></h3>
+        <p class="modal-summary" id="modalSummary"></p>
+        <div class="modal-columns">
+          <div class="modal-col">
+            <h4>Contexte &amp; Architecture</h4>
+            <p id="modalArchitecture"></p>
+          </div>
+          <div class="modal-col">
+            <h4>Points clés livrés</h4>
+            <ul id="modalHighlights"></ul>
+          </div>
+        </div>
+        <div class="modal-stack" id="modalStack"></div>
+        <div class="modal-footer">
+          <div class="modal-links" id="modalLinks"></div>
+          <div class="modal-nav">
+            <button type="button" class="btn btn-secondary btn-sm" id="modalPrev" aria-label="Projet précédent">← Précédent</button>
+            <button type="button" class="btn btn-secondary btn-sm" id="modalNext" aria-label="Projet suivant">Suivant →</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Back to Top -->
+  <button type="button" class="back-to-top" id="backToTop" aria-label="Retour en haut de la page">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+  </button>
 
   <script src="script.js" defer></script>
 </body>
