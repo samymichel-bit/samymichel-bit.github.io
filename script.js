@@ -92,7 +92,8 @@
       ],
       stack: 'HTML5 · CSS3 · JS ES Modules · IndexedDB · Web Crypto AES-GCM · Mistral & Ollama',
       links: [
-        { label: 'Voir le dépôt GitHub ↗', href: 'https://github.com/samymichel-bit/hacksamAI', primary: true, external: true }
+        { label: 'Ouvrir en ligne ↗', href: 'https://samymichel-bit.github.io/hacksamAI/', primary: true, external: true },
+        { label: 'Voir le dépôt GitHub ↗', href: 'https://github.com/samymichel-bit/hacksamAI', primary: false, external: true }
       ]
     },
     {
@@ -232,7 +233,8 @@
       ],
       stack: 'React · TypeScript · Vite · Tailwind CSS · Dart 3 · Pandoc',
       links: [
-        { label: 'Voir le dépôt GitHub ↗', href: 'https://github.com/samymichel-bit/ApprendreDart', primary: true, external: true }
+        { label: 'Ouvrir en ligne ↗', href: 'https://samymichel-bit.github.io/ApprendreDart/', primary: true, external: true },
+        { label: 'Voir le dépôt GitHub ↗', href: 'https://github.com/samymichel-bit/ApprendreDart', primary: false, external: true }
       ]
     },
     {
@@ -272,7 +274,8 @@
       ],
       stack: 'C++11 · Dart · Flutter · Sockets TCP · Tests d invariants',
       links: [
-        { label: 'Voir le dépôt GitHub ↗', href: 'https://github.com/samymichel-bit/puissance4', primary: true, external: true }
+        { label: 'Jouer en ligne ↗', href: 'https://samymichel-bit.github.io/puissance4/', primary: true, external: true },
+        { label: 'Voir le dépôt GitHub ↗', href: 'https://github.com/samymichel-bit/puissance4', primary: false, external: true }
       ]
     }
   ];
