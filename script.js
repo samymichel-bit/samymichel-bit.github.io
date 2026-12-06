@@ -1,5 +1,5 @@
 /**
- * HackSam Digital Solutions — script.js
+ * HackSam Digital Solutions - script.js
  * Interactions : Navbar scroll, Mobile drawer, Category filters,
  * Case-study Lightbox modal, Interactive Automation Pipeline explorer,
  * Theme switch, Email copy, Web3Forms Contact form.
@@ -13,7 +13,7 @@
   const PROJECTS = [
     {
       id: 'boza',
-      title: 'BOZA — Emploi Flexible',
+      title: 'BOZA - Emploi Flexible',
       kicker: 'Projet Phare · Plateforme Emploi & Missions · Cameroun',
       image: '/src/assets/images/project_boza_app_1796500004036.jpg',
       alt: 'Professionnel consultant des offres de missions sur une application mobile d\'emploi et un ordinateur portable',
@@ -55,7 +55,7 @@
     },
     {
       id: 'pro1x',
-      title: 'PRO1X — Analyse Sportive',
+      title: 'PRO1X - Analyse Sportive',
       kicker: 'Full-Stack · SaaS par Abonnement',
       image: '/src/assets/images/project_pro1x_football_1796500005631.jpg',
       alt: 'Smartphone affichant un tableau d\'analyse de match de football avec heatmap et probabilités',
@@ -71,8 +71,7 @@
       ],
       stack: 'Next.js · TypeScript · Tailwind CSS · Django REST Framework · JWT · Docker',
       links: [
-        { label: 'Ouvrir la démo en ligne ↗', href: 'https://pro1x-frontend-olive.vercel.app', primary: true, external: true },
-        { label: 'Code source GitHub ↗', href: 'https://github.com/samymichel-bit/pro1x-frontend', primary: false, external: true }
+        { label: 'Ouvrir la démo en ligne ↗', href: 'https://pro1x-frontend-olive.vercel.app', primary: true, external: true }
       ]
     },
     {
@@ -82,16 +81,16 @@
       image: '/src/assets/images/project_hacksamai_chat_1796500006404.jpg',
       alt: 'Ordinateur portable affichant une interface sombre de chat IA avec onde vocale orange',
       summary:
-        "Interface IA conversationnelle 100 % autonome côté navigateur, sans serveur intermédiaire, axée sur la confidentialité locale et la vitesse de réponse.",
+        "Client IA web modulaire 100 % côté navigateur, sans serveur intermédiaire, compatible Mistral AI, Ollama en local hors-ligne et endpoints OpenAI.",
       architecture:
-        "Application JavaScript modulaire exploitant IndexedDB pour la persistance des conversations, Web Crypto API (AES-GCM) pour chiffrer les données sensibles localement et streaming direct depuis l'API Mistral.",
+        "Modules ES natifs exploitant IndexedDB pour l'historique et la mémoire, Web Crypto (PBKDF2 SHA-256 + AES-GCM) pour chiffrer les clés API et parseur Markdown anti-XSS.",
       highlights: [
-        'Streaming progressif des réponses sans backend dédié',
-        'Chiffrement local AES-GCM des clés et historiques dans le navigateur',
-        'Création et gestion de plusieurs agents spécialisés',
-        'Support de la dictée vocale et export des conversations'
+        'Streaming SSE temps réel compatible Mistral AI et Ollama local',
+        'Chiffrement Web Crypto PBKDF2 + AES-GCM des clés en local',
+        'Agents système personnalisables et export/import JSON',
+        'Tests unitaires Node.js et zéro étape de build'
       ],
-      stack: 'HTML5 · CSS3 · JavaScript · IndexedDB · Web Crypto AES-GCM · Mistral API',
+      stack: 'HTML5 · CSS3 · JS ES Modules · IndexedDB · Web Crypto AES-GCM · Mistral & Ollama',
       links: [
         { label: 'Voir le dépôt GitHub ↗', href: 'https://github.com/samymichel-bit/hacksamAI', primary: true, external: true }
       ]
@@ -113,8 +112,7 @@
       ],
       stack: 'HTML5 · CSS3 · JavaScript · Responsive Design · WhatsApp API',
       links: [
-        { label: 'Visiter le site en ligne ↗', href: 'https://afrikfeu-github-io.vercel.app', primary: true, external: true },
-        { label: 'Code source GitHub ↗', href: 'https://github.com/samymichel-bit/afrikfeu.github.io', primary: false, external: true }
+        { label: 'Visiter le site en ligne ↗', href: 'https://afrikfeu-github-io.vercel.app', primary: true, external: true }
       ]
     },
     {
@@ -175,6 +173,86 @@
       stack: 'HTML5 · CSS3 · JavaScript · Mobile-first · Panier FCFA · WhatsApp Checkout',
       links: [
         { label: 'Ouvrir la démo interactive ↗', href: 'projects/ecommerce-demo.html', primary: true, external: false }
+      ]
+    },
+    {
+      id: 'attestacam',
+      title: 'AttestaCam',
+      kicker: 'Open Source · Cryptographie & EdTech · Cameroun',
+      image: null,
+      summary:
+        "Système de scellement cryptographique Ed25519/CBOR et de vérification hors-ligne des diplômes et attestations académiques par QR code.",
+      architecture:
+        "Backend FastAPI + SQLite avec signature Ed25519, validation 4-yeux avant scellement, génération d'attestations PDF et interface PWA de contrôle hors-ligne.",
+      highlights: [
+        'Signatures Ed25519 et encodage compact CBOR lisibles hors-ligne',
+        'Double validation administrative avant émission',
+        'Génération PDF avec QR code de vérification intégré',
+        'Tests automatisés pytest et pipeline CI GitHub Actions'
+      ],
+      stack: 'Python · FastAPI · Ed25519 · CBOR · SQLite · PWA · Docker',
+      links: [
+        { label: 'Voir le dépôt GitHub ↗', href: 'https://github.com/samymichel-bit/attestacam', primary: true, external: true }
+      ]
+    },
+    {
+      id: 'colisroute',
+      title: 'ColisRoute',
+      kicker: 'Open Source · Logistique Interurbaine · OHADA AUCTMR',
+      image: null,
+      summary:
+        "Logiciel B2B hors-ligne de guichet colis conçu pour les agences de voyage interurbaines au Cameroun, aligné sur l'Acte Uniforme OHADA.",
+      architecture:
+        "API FastAPI + SQLite offline-first avec bordereau thermique 80 mm PDF, QR Ed25519, retrait sécurisé par OTP et suivi direction anti-coulage.",
+      highlights: [
+        'Fonctionnement continu au guichet même sans connexion stable',
+        'Retrait sécurisé par code OTP et justificatif QR signé',
+        'Tableau de suivi direction pour limiter les fuites de recettes',
+        'Conteneurisation Docker et suite pytest vérifiée en CI'
+      ],
+      stack: 'Python · FastAPI · SQLite · QR Ed25519 · Offline-First · Docker',
+      links: [
+        { label: 'Voir le dépôt GitHub ↗', href: 'https://github.com/samymichel-bit/colisroute', primary: true, external: true }
+      ]
+    },
+    {
+      id: 'apprendredart',
+      title: 'ApprendreDart (DartLab)',
+      kicker: 'Open Source · Éducation Francophone · Dart 3',
+      image: null,
+      summary:
+        "Ressource complète pour apprendre Dart 3 en français : manuel structuré de 28 chapitres (Markdown et PDF) et plateforme web interactive.",
+      architecture:
+        "Interface React + TypeScript + Vite avec éditeur Monaco, lecture dynamique du cours Markdown et chaîne d'édition Pandoc/LaTeX.",
+      highlights: [
+        '28 chapitres progressifs de zéro à async/await et tests',
+        'Plateforme interactive React + TypeScript testée en CI',
+        'Exports PDF et DOCX générés depuis une source unique',
+        'Progression locale sauvegardée sans compte requis'
+      ],
+      stack: 'React · TypeScript · Vite · Tailwind CSS · Dart 3 · Pandoc',
+      links: [
+        { label: 'Voir le dépôt GitHub ↗', href: 'https://github.com/samymichel-bit/ApprendreDart', primary: true, external: true }
+      ]
+    },
+    {
+      id: 'projethash',
+      title: 'Table de hachage C11',
+      kicker: 'Open Source · Systèmes & Algorithmique C11',
+      image: null,
+      summary:
+        "Table de hachage avec chaînage séparé en C11 pour la gestion de matricules étudiants, équipée d'un benchmark comparatif de 4 fonctions de hachage.",
+      architecture:
+        "Code C11 strict (-Wall -Wextra -Werror -pedantic) comparant sum_bytes, djb2, fnv1a et sdbm sur jeu réel et 5 000 matricules synthétiques, testé sous ASan/UBSan.",
+      highlights: [
+        'Comparaison empirique des collisions, chi2 et temps de recherche',
+        'Lecture robuste sans scanf via fgets, strtol et strtof',
+        'Suite de tests C11 validée sous AddressSanitizer et UBSan',
+        'Pipeline GitHub Actions exécutant tests et benchmarks'
+      ],
+      stack: 'C11 · GCC · AddressSanitizer · Benchmark · Makefile · GitHub Actions',
+      links: [
+        { label: 'Voir le dépôt GitHub ↗', href: 'https://github.com/samymichel-bit/projet_hash', primary: true, external: true }
       ]
     }
   ];

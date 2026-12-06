@@ -1,5 +1,5 @@
 /**
- * back-to-portfolio.js — Composant partagé "Retour au portfolio"
+ * back-to-portfolio.js - Composant partagé "Retour au portfolio"
  * Injecte automatiquement un lien flottant vers la page principale du portfolio.
  * Utilisation : <script src="back-to-portfolio.js"></script>
  */

@@ -1,45 +1,34 @@
-# HackSam Digital Solutions — Portfolio
+# Portfolio de Samy Michel (HackSam)
 
-Portfolio professionnel de **Samy Michel** (**HackSam**), développeur Full-Stack Python, Web & Automatisation basé à Yaoundé, Cameroun.
+Portfolio personnel de **Samy Michel**, etudiant en Licence 2 Informatique (ICT4D) a l'Universite de Yaounde I et developpeur Full-Stack Python, TypeScript, C11 et Flutter.
 
-🌐 **En ligne** : [hacksam-github-io.vercel.app](https://hacksam-github-io.vercel.app/)  
-🐙 **GitHub** : [@samymichel-bit](https://github.com/samymichel-bit)
+- **En ligne** : [hacksam-github-io.vercel.app](https://hacksam-github-io.vercel.app/)
+- **GitHub** : [@samymichel-bit](https://github.com/samymichel-bit)
 
-## 🚀 Aperçu
+## Apercu
 
-Vitrine technique présentant le profil, la stack et les réalisations de Samy Michel :
-- **Stack Backend & Data** : Python, Django / DRF, Flask, FastAPI, PostgreSQL, Redis, Celery
-- **Frontend & UI** : HTML5, CSS3, JavaScript, TypeScript, Tailwind CSS, React / Next.js
-- **Infra & Automatisation** : Docker, Git & GitHub, Nginx, n8n, APIs WhatsApp Business, intégrations IA
-- **Projets mis en avant** : BOZA, EduDoc (EduBot), PRO1X, HackSamAI, Afrik Feu et Services, ainsi que des démos interactives locales.
+Vitrine technique presentant les projets open-source et plateformes realisees :
+- **Projets open-source** : AttestaCam, ColisRoute, HackSamAI, ApprendreDart (DartLab), Table de hachage C11 (`projet_hash`) et Puissance 4 Flutter/C++.
+- **Projets deployes & demos** : BOZA, EduDoc, PRO1X et prototypes web interactifs (`projects/`).
+- **Stack principale** : Python (FastAPI, Django REST), TypeScript / React / Next.js, C11, Dart / Flutter, PostgreSQL, SQLite, Docker.
 
-## 📂 Structure du projet
+## Structure du depot
 
 ```
 hacksam.github.io/
-├── index.html              → Page principale du portfolio (SEO, JSON-LD, accessibilité)
-├── style.css               → Design system (#FF7A00 / #0F172A), responsive, reduced-motion
-├── script.js               → Navigation, scrollspy, filtres projets, formulaire Web3Forms
-├── 404.html                → Page d'erreur personnalisée
-├── sitemap.xml             → Référencement SEO
-├── robots.txt              → Configuration crawl SEO
-├── images/
-│   └── ma-photo.png        → Photo de profil
-└── projects/
-    ├── back-to-portfolio.js        → Composant retour portfolio
-    ├── zangalewe.html              → Démo site restaurant
-    ├── betmind-pro-v6-online.html  → Démo dashboard analyse sportive
-    └── ecommerce-demo.html         → Démo boutique e-commerce (FCFA)
+├── index.html                      # Page principale du portfolio (SEO, JSON-LD, accessibilite)
+├── style.css                       # Systeme de design responsive
+├── script.js                       # Navigation, filtres projets, modales et formulaire
+├── 404.html                        # Page d'erreur personnalisee
+├── sitemap.xml / robots.txt        # Referencement SEO
+├── images/                         # Ressources visuelles
+└── projects/                       # Demos web interactives
 ```
 
-## ▶️ Lancer en local
+## Lancer en local
 
 ```bash
 python3 -m http.server 8000
 ```
 
-Puis ouvrir `http://localhost:8000`.
-
-## 📜 Licence
-
-© 2026 HackSam Digital Solutions. Tous droits réservés.
+Ouvrir ensuite `http://localhost:8000`.
