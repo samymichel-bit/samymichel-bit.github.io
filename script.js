@@ -15,7 +15,7 @@
       id: 'boza',
       title: 'BOZA - Emploi Flexible',
       kicker: 'Projet Phare · Plateforme Emploi & Missions · Cameroun',
-      image: '/src/assets/images/project_boza_app_1796500004036.jpg',
+      image: 'src/assets/images/project_boza_app_1796500004036.jpg',
       alt: 'Professionnel consultant des offres de missions sur une application mobile d\'emploi et un ordinateur portable',
       summary:
         "Plateforme complète connectant entreprises locales et talents disponibles pour des missions courtes et flexibles, avec gestion de bout en bout du recrutement jusqu'à la validation.",
@@ -36,7 +36,7 @@
       id: 'edudoc',
       title: 'EduDoc (EduBot)',
       kicker: 'EdTech & IA · Application Académique · Afrique Francophone',
-      image: '/src/assets/images/project_edudoc_study_1796500005871.jpg',
+      image: 'src/assets/images/project_edudoc_study_1796500005871.jpg',
       alt: 'Étudiante résolvant des exercices scientifiques à l\'aide d\'une tablette affichant des courbes mathématiques',
       summary:
         "Assistant académique conçu pour accompagner élèves et étudiants francophones dans la résolution d'épreuves scientifiques, même avec une connexion mobile instable.",
@@ -57,7 +57,7 @@
       id: 'pro1x',
       title: 'PRO1X - Analyse Sportive',
       kicker: 'Full-Stack · SaaS par Abonnement',
-      image: '/src/assets/images/project_pro1x_football_1796500005631.jpg',
+      image: 'src/assets/images/project_pro1x_football_1796500005631.jpg',
       alt: 'Smartphone affichant un tableau d\'analyse de match de football avec heatmap et probabilités',
       summary:
         "Application web mobile-first d'analyses et pronostics sportifs fonctionnant sur un modèle d'abonnement, optimisée pour la consultation rapide sur smartphone.",
@@ -78,7 +78,7 @@
       id: 'hacksamai',
       title: 'HackSamAI',
       kicker: 'Open Source · IA Conversationnelle Client-Side',
-      image: '/src/assets/images/project_hacksamai_chat_1796500006404.jpg',
+      image: 'src/assets/images/project_hacksamai_chat_1796500006404.jpg',
       alt: 'Ordinateur portable affichant une interface sombre de chat IA avec onde vocale orange',
       summary:
         "Client IA web modulaire 100 % côté navigateur, sans serveur intermédiaire, compatible Mistral AI, Ollama en local hors-ligne et endpoints OpenAI.",
@@ -253,6 +253,26 @@
       stack: 'C11 · GCC · AddressSanitizer · Benchmark · Makefile · GitHub Actions',
       links: [
         { label: 'Voir le dépôt GitHub ↗', href: 'https://github.com/samymichel-bit/projet_hash', primary: true, external: true }
+      ]
+    },
+    {
+      id: 'puissance4',
+      title: 'Puissance 4 (C++11 vers Flutter)',
+      kicker: 'Open Source · POO C++11 & Mobile Flutter',
+      image: null,
+      summary:
+        "Jeu Puissance 4 demarre en C++11 (POO) puis porte en application multiplateforme Flutter / Dart avec separation stricte du moteur et des entrees/sorties.",
+      architecture:
+        "Moteur pur C++11 et Dart (plateau 6x7, detection 4 directions, Undo), IA a 3 niveaux (aleatoire, tactique, heuristique ponderee) et multijoueur reseau local sur sockets TCP.",
+      highlights: [
+        '12 invariants fondamentaux verifies en C++ et en tests unitaires Dart',
+        'IA a 3 niveaux de difficulte + mode demonstration IA vs IA',
+        'Multijoueur sur reseau local Wi-Fi / Hotspot via TCP (LocalMultiplayerService)',
+        'Historique des decisions d architecture documente dans docs/decisions/'
+      ],
+      stack: 'C++11 · Dart · Flutter · Sockets TCP · Tests d invariants',
+      links: [
+        { label: 'Voir le dépôt GitHub ↗', href: 'https://github.com/samymichel-bit/puissance4', primary: true, external: true }
       ]
     }
   ];
